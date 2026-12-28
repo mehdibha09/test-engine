@@ -1,0 +1,10 @@
+@import "@fontsource/anton/latin-400.css";
+@import "@fontsource/inter/latin-400.css";
+@import "@fontsource/inter/latin-900.css";
+@import "@fontsource/poppins/latin-600.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Inter, system-ui, sans-serif;
+  --font-display: Anton, Impact, sans-serif;
+}

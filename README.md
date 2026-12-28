@@ -1,67 +1,46 @@
-# test-engine — NEVER ERASED Shorts Engine
+# test-engine: Relentless Ink Shorts Engine
 
-Turns a few lines of text into a silent stickman motivation Short:
-**1080×1920, 30 fps, H.264 + AAC, -14 LUFS, plus a cover image.**
+Turn a story file (JSON) plus a few illustrations into a 1080×1920, 30 fps YouTube Short, with cuts on the beat,
+parallax, sticker-outline characters, kinetic text, effects and synthesised sound design.
+
+**Sample:** [`samples/cliff-young.mp4`](samples/cliff-young.mp4) (46 s, "He Came In Farm Boots")
 
 ## Quick start
 
 ```bash
 npm install
-# .env  ->  DATABASE_URL=postgresql://user:password@host:5432/dbname
-npx drizzle-kit push      # drizzle.config.json holds the database URL it uses
-npm run build && npm start
+pip install -r requirements.txt
+python3 tools/fetch_music.py                     # downloads your Drive tracks into music/
+node render.mjs stories/cliff-young.json         # -> out/cliff-young.mp4
+node render.mjs stories/cliff-young.json --stills  # fast layout check, one frame per scene
+npm run dev                                      # browser studio: preview, edit, export
 ```
 
-Open http://localhost:3000, pick a template, fill the lines, **Generate short**, edit, **Export MP4**.
+`npm run build` creates a single file, `dist/index.html`, that works offline (add the MP3 inside the page).
 
-### Without the web app
+## Make a new Short
 
-```bash
-node scripts/render.ts --template weight -o renders/weight.mp4
-node scripts/render.ts stories/bell.json -o renders/bell.mp4
-node scripts/render.ts stories/bell.json -o renders/check.mp4 --stills 0,5,12   # quick images
-```
+1. `python3 tools/new_story.py terry-fox "Terry Fox"`
+2. Generate the images listed in `art/terry-fox/PROMPTS.md`.
+3. `python3 tools/cutout.py art/terry-fox assets/terry-fox`
+4. Edit the text in `stories/terry-fox.json`.
+5. `node render.mjs stories/terry-fox.json --stills`, fix, then render without `--stills`.
 
-## Templates
+The browser studio bundles only the pilot's art. For another story, paste its JSON and use "Add your images".
 
-| id | Name | Idea |
-|---|---|---|
-| `weight` | Hidden Weight | judgement → hidden burdens → fall → gold rise → question |
-| `bell` | The Quit Bell | a bell that ends the pain, and the choice not to ring it |
-| `counter` | Day 1 → Day 365 | a number that keeps climbing |
-| `door` | Guess Who He Becomes | open loop: who walks out? |
-
-## Story format
-
-A story is JSON (examples in `stories/`, rules in `src/engine/types.ts`):
-
-| Scene field | Values |
-|---|---|
-| `duration` | 0.4-15 s (whole video max 60 s) |
-| `set` | stairs, road, room, gym, summit, void |
-| `mood` | cold, night, storm, warm, dawn, dark |
-| `action` | stand, walk, run, climb, drag, fall, crawl, kneel, rise, pushup, pullup, sit, punch, celebrate |
-| `text`, `textStyle` | `\n` new line, `*word*` accent colour; hook, caption, punch, final |
-| `camera` / `transition` | static, push, pull, shake, tilt / cut, flash, black, whip, blink |
-| `weather`, `sfx` | snow, rain, embers, dust / boom, whoosh, crack, bell, heartbeat, riser, chain, tick, shine |
-| `cracks`, `gold`, `energy` | damage 0-1, gold scars, music intensity 0-1 |
-| `burdens`, `counter`, `crowd`, `prop` | labelled blocks, climbing number, watchers, bell or door |
-
-To add a formula, add one entry to `src/engine/templates.ts`.
+Options: `--music file.mp3`, `--voice narration.mp3` (music is ducked), `--no-music`, `--out file.mp4`.
 
 ## Layout
 
-```
-src/engine/     renderer, rig, sets, audio, templates (used by browser and export)
-src/app/        studio, playbook, API
-scripts/        render.ts (export), study.sh (analyse reference videos)
-stories/        example stories
-docs/           STUDY.md · TOOLS.md · CHANNEL.md
-music/          your own tracks (ignored by git)
-```
+| Path | What it is |
+|---|---|
+| `engine/core.js` | Renderer shared by the CLI and the browser |
+| `engine/audio.js` | Sound effects generated in code |
+| `render.mjs` | MP4 exporter |
+| `stories/` | One JSON per episode |
+| `art/`, `assets/` | Raw images, then engine-ready layers |
+| `tools/` | Study, music, cutout, scaffold, banner |
+| `src/` | Web studio |
+| `brand/` | Channel avatar and banner |
 
-## Before putting it online
-
-The studio has **no login**: anyone with the address can create, delete and render stories, and fetch files
-in `music/`. Add authentication before hosting it publicly. It renders one video at a time and needs a
-server that can run a child process and write to disk (not a serverless function).
+Docs: [TOOLS.md](TOOLS.md) · [STYLE_GUIDE.md](STYLE_GUIDE.md) · [CHANNEL.md](CHANNEL.md)

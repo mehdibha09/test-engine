@@ -1,0 +1,5 @@
+yt-dlp
+imageio-ffmpeg
+gdown
+pillow
+numpy

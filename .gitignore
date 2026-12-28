@@ -1,16 +1,9 @@
 node_modules/
-.next/
-next-env.d.ts
-*.tsbuildinfo
-.env
-.env*.local
-
-# generated videos
-renders/
-
-# third-party music is NOT redistributed (copyright). See music/README.md
-music/*
-!music/README.md
-
-# local research frames of other creators' videos
+dist/
+out/
+music/
+study/
 .study/
+cookies*.txt
+.env
+__pycache__/

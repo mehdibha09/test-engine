@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "slug": "cliff-young",
+    "title": "He Came In Farm Boots",
+    "channel": "@RelentlessInk",
+    "bpm": 95,
+    "assets": "assets/cliff-young"
+  },
+  "music": {
+    "file": "music/FUNK UNIVERSO (Instrumental - Super Slowed).mp3",
+    "drop": 20.09,
+    "dropScene": "keptgoing",
+    "volume": 0.85
+  },
+  "scenes": [
+    {
+      "id": "hook", "beats": 5, "bg": "bg_start", "sfx": ["impact"],
+      "camera": { "from": [1.0, 0.5, 0.5], "to": [1.14, 0.5, 0.47] },
+      "layers": [{ "img": "fg_old", "x": 0.5, "y": 0.92, "h": 0.6 }],
+      "fx": ["dust"],
+      "texts": [{ "style": "hook", "text": "HE CAME IN\n*FARM* *BOOTS.*", "y": 0.17, "instant": true }]
+    },
+    {
+      "id": "guess", "beats": 5, "type": "mystery", "env": "street", "transition": "whip", "sfx": ["whoosh", "tick@2"],
+      "figure": { "pose": "walk" },
+      "camera": { "from": [1.0, 0.5, 0.5], "to": [1.1, 0.5, 0.52] },
+      "fx": ["dust"],
+      "texts": [{ "style": "caption", "text": "GUESS WHO." }]
+    },
+    {
+      "id": "age", "beats": 5, "type": "mystery", "env": "dawn", "sign": "61", "transition": "cut", "sfx": ["tick", "tick@1", "tick@2"],
+      "figure": { "pose": "idle", "s": 0.82 },
+      "camera": { "from": [1.12, 0.5, 0.48], "to": [1.0, 0.5, 0.5] },
+      "texts": [{ "style": "caption", "text": "*61* YEARS OLD." }]
+    },
+    {
+      "id": "farm", "beats": 8, "bg": "farm", "transition": "flash", "sfx": ["thunder", "whoosh"],
+      "camera": { "from": [1.25, 0.46, 0.38], "to": [1.0, 0.5, 0.5] },
+      "fx": ["rain", "lightning"],
+      "texts": [
+        { "style": "caption", "text": "A POTATO FARMER.", "y": 0.13, "until": 3 },
+        { "style": "pop", "text": "HE CHASED SHEEP\nFOR *DAYS.*", "at": 3, "y": 0.66 }
+      ]
+    },
+    {
+      "id": "laugh", "beats": 9, "bg": "bg_start", "transition": "zoom", "sfx": ["whoosh", "impact@4"],
+      "camera": { "from": [1.03, 0.47, 0.5], "to": [1.12, 0.52, 0.52] },
+      "tint": "rgba(60,20,10,0.12)",
+      "layers": [
+        { "img": "fg_athletes", "x": 0.62, "y": 0.8, "h": 0.42, "anim": "laugh", "depth": 1.15 },
+        { "img": "fg_old", "x": 0.27, "y": 0.94, "h": 0.4, "anim": "rise", "depth": 1.5 }
+      ],
+      "texts": [
+        { "style": "hook", "text": "875 KM.", "size": 210, "y": 0.15, "until": 4 },
+        { "style": "caption", "text": "SYDNEY → MELBOURNE", "y": 0.26, "until": 4 },
+        { "style": "hook", "text": "AGAINST\n*PROS.*", "at": 4, "y": 0.18 }
+      ]
+    },
+    {
+      "id": "behind", "beats": 6, "bg": "bg_night", "transition": "fade", "sfx": ["bell", "riser@6"],
+      "camera": { "from": [1.0, 0.5, 0.5], "to": [1.12, 0.48, 0.55] },
+      "tint": "rgba(5,10,40,0.2)",
+      "layers": [{ "img": "fg_run", "x": 0.5, "y": 0.72, "h": 0.25, "anim": "shuffle", "approach": 1.12 }],
+      "texts": [
+        { "style": "caption", "text": "DAY 1:", "y": 0.16 },
+        { "style": "hook", "text": "*FAR* *BEHIND.*", "at": 2, "y": 0.26 }
+      ]
+    },
+    {
+      "id": "keptgoing", "beats": 9, "bg": "bg_night", "transition": "flash", "shake": true, "sfx": ["impact", "impact@4"],
+      "camera": { "from": [1.3, 0.5, 0.55], "to": [1.08, 0.5, 0.5] },
+      "layers": [{ "img": "fg_run", "x": 0.5, "y": 0.9, "h": 0.46, "anim": "shuffle", "approach": 1.16 }],
+      "fx": ["speedlines", "dust"],
+      "texts": [
+        { "style": "pop", "text": "WHILE THEY SLEPT...", "y": 0.18, "until": 4 },
+        { "style": "hook", "text": "HE KEPT\n*GOING.*", "at": 4, "y": 0.18 }
+      ]
+    },
+    {
+      "id": "card", "beats": 4, "type": "card", "transition": "cut", "shake": true, "sfx": ["impact"],
+      "texts": [{ "style": "hook", "text": "SLOW.\nSTEADY.\n*NO* *QUIT.*", "size": 230, "y": 0.45 }]
+    },
+    {
+      "id": "finish", "beats": 9, "bg": "bg_finish", "transition": "flash", "sfx": ["cheer", "impact"],
+      "camera": { "from": [1.08, 0.5, 0.52], "to": [1.0, 0.5, 0.5] },
+      "backFx": ["sunburst"],
+      "layers": [{ "img": "fg_win", "x": 0.5, "y": 1.0, "h": 0.49, "anim": "jump", "shadow": false }],
+      "fx": ["confetti"],
+      "texts": [
+        { "style": "hook", "text": "5 DAYS.\n*15* *HOURS.*", "y": 0.17, "until": 5 },
+        { "style": "hook", "text": "HE WON BY\n*10* *HOURS.*", "at": 5, "y": 0.17 }
+      ]
+    },
+    {
+      "id": "prize", "beats": 7, "bg": "bg_finish", "transition": "fade", "sfx": ["whoosh"],
+      "camera": { "from": [1.3, 0.5, 0.4], "to": [1.42, 0.5, 0.4] },
+      "tint": "rgba(20,5,0,0.3)",
+      "layers": [{ "img": "fg_old", "x": 0.5, "y": 1.12, "h": 0.8, "shadow": false }],
+      "fx": ["embers"],
+      "texts": [{ "style": "pop", "text": "THEN HE GAVE\nMOST OF THE PRIZE\n*AWAY.*", "y": 0.16 }]
+    },
+    {
+      "id": "outro", "beats": 6, "bg": "bg_start", "transition": "zoom", "sfx": ["impact"],
+      "camera": { "from": [1.1, 0.5, 0.45], "to": [1.24, 0.5, 0.42] },
+      "layers": [{ "img": "fg_run", "x": 0.5, "y": 0.93, "h": 0.52, "anim": "shuffle" }],
+      "fx": ["dust"],
+      "texts": [
+        { "style": "hook", "text": "CLIFF YOUNG.\n1983.", "y": 0.16 },
+        { "style": "banner", "text": "KEEP SHUFFLING", "at": 2, "y": 0.68 }
+      ]
+    }
+  ]
+}
