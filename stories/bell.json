@@ -1,0 +1,153 @@
+{
+  "title": "ONE RING AND THE PAIN STOPS. ",
+  "accent": "#ff8a1f",
+  "watermark": "@NeverErasedVisuals",
+  "music": {
+    "source": "synth",
+    "volume": 0.9
+  },
+  "scenes": [
+    {
+      "duration": 2.6,
+      "set": "void",
+      "mood": "night",
+      "action": "kneel",
+      "prop": "bell",
+      "text": "ONE RING AND\nTHE PAIN *STOPS.*",
+      "textStyle": "hook",
+      "camera": "push",
+      "weather": "rain",
+      "sfx": [
+        "bell",
+        "boom"
+      ],
+      "energy": 0.25,
+      "cracks": 0.35
+    },
+    {
+      "duration": 3.4,
+      "set": "road",
+      "mood": "storm",
+      "action": "run",
+      "weather": "rain",
+      "text": "EVERY NIGHT.\n*ALONE.*",
+      "transition": "whip",
+      "camera": "tilt",
+      "sfx": [
+        "boom"
+      ],
+      "energy": 0.55,
+      "cracks": 0.4
+    },
+    {
+      "duration": 3,
+      "set": "gym",
+      "mood": "night",
+      "action": "pushup",
+      "transition": "whip",
+      "zoom": 1.2,
+      "counter": {
+        "label": "Night",
+        "from": 1,
+        "to": 97
+      },
+      "energy": 0.75,
+      "cracks": 0.55
+    },
+    {
+      "duration": 3,
+      "set": "gym",
+      "mood": "dark",
+      "action": "pullup",
+      "transition": "flash",
+      "camera": "pull",
+      "text": "NO ONE\nIS *WATCHING.*",
+      "energy": 0.85,
+      "cracks": 0.65,
+      "sfx": [
+        "boom"
+      ]
+    },
+    {
+      "duration": 3.2,
+      "set": "road",
+      "mood": "storm",
+      "action": "fall",
+      "transition": "whip",
+      "weather": "rain",
+      "camera": "shake",
+      "sfx": [
+        "crack",
+        "boom"
+      ],
+      "energy": 0.15,
+      "cracks": 0.8,
+      "zoom": 1.15
+    },
+    {
+      "duration": 4,
+      "set": "void",
+      "mood": "dark",
+      "action": "kneel",
+      "prop": "bell",
+      "text": "\"NOBODY WOULD\n*BLAME YOU.*\"",
+      "camera": "push",
+      "transition": "blink",
+      "sfx": [
+        "heartbeat",
+        "riser"
+      ],
+      "energy": 0.05,
+      "cracks": 0.9
+    },
+    {
+      "duration": 3.2,
+      "set": "void",
+      "mood": "dark",
+      "action": "rise",
+      "prop": "bell",
+      "text": "*NOT TODAY.*",
+      "textStyle": "punch",
+      "sfx": [
+        "crack",
+        "shine"
+      ],
+      "energy": 0.6,
+      "cracks": 1,
+      "gold": true,
+      "weather": "embers"
+    },
+    {
+      "duration": 3.4,
+      "set": "road",
+      "mood": "dawn",
+      "action": "run",
+      "transition": "flash",
+      "camera": "pull",
+      "sfx": [
+        "boom"
+      ],
+      "energy": 1,
+      "cracks": 1,
+      "gold": true,
+      "weather": "dust"
+    },
+    {
+      "duration": 3,
+      "set": "summit",
+      "mood": "dawn",
+      "action": "stand",
+      "text": "TIRED IS NOT\n*FINISHED.*",
+      "textStyle": "final",
+      "transition": "flash",
+      "camera": "push",
+      "zoom": 0.98,
+      "sfx": [
+        "shine"
+      ],
+      "energy": 0.4,
+      "cracks": 1,
+      "gold": true
+    }
+  ]
+}

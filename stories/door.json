@@ -1,0 +1,128 @@
+{
+  "title": "WATCH WHO WALKS OUT. ",
+  "accent": "#ff8a1f",
+  "watermark": "@NeverErasedVisuals",
+  "music": {
+    "source": "synth",
+    "volume": 0.9
+  },
+  "scenes": [
+    {
+      "duration": 2.6,
+      "set": "void",
+      "mood": "night",
+      "action": "walk",
+      "prop": "door",
+      "text": "WATCH WHO\n*WALKS OUT.*",
+      "textStyle": "hook",
+      "camera": "push",
+      "sfx": [
+        "boom",
+        "riser"
+      ],
+      "energy": 0.35,
+      "cracks": 0.5
+    },
+    {
+      "duration": 3.6,
+      "set": "room",
+      "mood": "night",
+      "action": "sit",
+      "text": "HE QUIT\n*EVERYTHING.*",
+      "transition": "blink",
+      "camera": "pull",
+      "zoom": 1.15,
+      "energy": 0.2,
+      "cracks": 0.65
+    },
+    {
+      "duration": 3.6,
+      "set": "room",
+      "mood": "dark",
+      "action": "rise",
+      "text": "THEN ONE NIGHT:\n*NO MORE.*",
+      "sfx": [
+        "heartbeat"
+      ],
+      "energy": 0.3,
+      "cracks": 0.75,
+      "zoom": 1.2
+    },
+    {
+      "duration": 3.2,
+      "set": "road",
+      "mood": "cold",
+      "action": "run",
+      "counter": {
+        "label": "Day",
+        "from": 1,
+        "to": 200
+      },
+      "transition": "flash",
+      "weather": "snow",
+      "sfx": [
+        "boom"
+      ],
+      "energy": 0.7,
+      "cracks": 0.8
+    },
+    {
+      "duration": 2.8,
+      "set": "gym",
+      "mood": "night",
+      "action": "pushup",
+      "transition": "whip",
+      "zoom": 1.25,
+      "energy": 0.85,
+      "cracks": 0.85
+    },
+    {
+      "duration": 2.8,
+      "set": "gym",
+      "mood": "warm",
+      "action": "punch",
+      "transition": "whip",
+      "camera": "tilt",
+      "sfx": [
+        "boom"
+      ],
+      "energy": 0.9,
+      "cracks": 0.9
+    },
+    {
+      "duration": 3.6,
+      "set": "void",
+      "mood": "dark",
+      "action": "walk",
+      "prop": "door",
+      "camera": "push",
+      "transition": "black",
+      "sfx": [
+        "riser",
+        "heartbeat"
+      ],
+      "energy": 0.15,
+      "cracks": 1,
+      "gold": true
+    },
+    {
+      "duration": 3.6,
+      "set": "summit",
+      "mood": "dawn",
+      "action": "stand",
+      "text": "SAME MAN.\n*NEW PROOF.*",
+      "textStyle": "final",
+      "transition": "flash",
+      "camera": "push",
+      "zoom": 0.98,
+      "sfx": [
+        "boom",
+        "shine"
+      ],
+      "energy": 1,
+      "cracks": 1,
+      "gold": true,
+      "weather": "embers"
+    }
+  ]
+}
