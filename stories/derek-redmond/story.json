@@ -26,7 +26,7 @@
 
     { "template": "injury", "seconds": 3.2, "transition": "punch", "snap_at": 0.55, "sfx_word": "POP!", "sfx_word_y": 1400,
       "caption": "HIS HAMSTRING|!TORE.", "caption_at": 1.2, "caption_size": 140,
-      "sfx": [ { "name": "steps", "at": 0.0, "seconds": 0.55 }, { "name": "snap", "at": 0.55, "gain": 1.4, "duck": 1.5 }, { "name": "ting", "at": 0.8, "gain": 0.5 } ] },
+      "sfx": [ { "name": "steps", "at": 0.0, "seconds": 0.55 }, { "name": "snap", "at": 0.55, "gain": 1.4 }, { "name": "ting", "at": 0.8, "gain": 0.5 } ] },
 
     { "template": "closeup", "seconds": 2.8, "transition": "dip", "caption": "FOUR YEARS.|!GONE.", "caption_y": 1430, "caption_size": 140,
       "sfx": [ { "name": "heartbeat", "at": 0.1, "seconds": 2.6 } ] },

@@ -9,6 +9,8 @@ def main():
     r.add_argument("story")
     r.add_argument("--workers", type=int)
     r.add_argument("--preview", action="store_true", help="540x960 quick render")
+    au = sub.add_parser("audio", help="export only the final soundtrack (no video render)")
+    au.add_argument("story")
     s = sub.add_parser("stills", help="contact sheet of every scene (fast review)")
     s.add_argument("story")
     s.add_argument("--at", type=float, nargs="*")
@@ -34,6 +36,16 @@ def main():
         from .render import render
 
         render(a.story, a.workers, a.preview)
+    elif a.cmd == "audio":
+        from .audio import mix, plan_timeline
+        from .config import OUTPUT
+        from .render import load_story
+
+        story, _ = load_story(a.story)
+        target = OUTPUT / a.story / "soundtrack.wav"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        mix(plan_timeline(story), story, target)
+        print(target)
     elif a.cmd == "stills":
         from .render import stills
 

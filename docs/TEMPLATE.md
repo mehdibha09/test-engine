@@ -45,6 +45,8 @@ new kind of movement needs a new function in `shorts/scenes.py`.
 | `caption` | `\|` = new line, `*word` = gold, `!word` = red |
 | `caption_at`, `caption_y`, `caption_size` | delay, position, size |
 | `drop: true` | this scene starts exactly on the music drop |
+| `music_fx` | per-scene music edit: `open_up old_radio pump close_down tape_stop underwater rise stutter drop wide dream echo_out none` (defaults come from the template) |
+| `music.edit: false` | use the track untouched |
 | `music.drop_at`, `music.offset` | override the automatic drop detection |
 | `sfx` | `boom whoosh snap gun heartbeat crowd steps riser ting`, with `at`, `seconds`, `gain`, `duck` |
 

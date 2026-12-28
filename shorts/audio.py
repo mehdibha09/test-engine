@@ -5,6 +5,7 @@ from pathlib import Path
 import numpy as np
 
 from .config import MUSIC
+from .music_edit import arrange
 
 SR = 44100
 
@@ -55,7 +56,7 @@ def plan_timeline(story):
     scenes = [dict(s) for s in story["scenes"]]
     starts = np.concatenate([[0], np.cumsum([s["seconds"] for s in scenes])]).astype(float)
     path = pick_track(story)
-    offset, tempo, music = 0.0, 0.0, None
+    offset, tempo, music, hits = 0.0, 0.0, None, []
     if path:
         music = load(path)
         mono = music.mean(0)
@@ -67,6 +68,7 @@ def plan_timeline(story):
             offset = drop - starts[drop_scene]
         offset = story["music"].get("offset", max(offset, 0.0))
         local = grid - offset
+        hits = [round(float(b), 4) for b in local if 0 <= b <= starts[-1]]
         for i in range(1, len(starts) - 1):
             if scenes[i].get("drop"):
                 continue
@@ -80,6 +82,7 @@ def plan_timeline(story):
             beat = 60.0 / tempo
             s["beat"] = beat * 2 if beat < 0.45 else beat
     return {"scenes": scenes, "duration": float(starts[-1]), "offset": float(offset), "tempo": tempo,
+            "beats": hits,
             "track": path.name if path else None, "music": music}
 
 
@@ -164,6 +167,8 @@ def mix(timeline, story, out_path: Path):
         src_from, dst_from = max(start, 0), max(-start, 0)
         n = max(0, min(total - dst_from, music.shape[1] - src_from))
         bed[:, dst_from:dst_from + n] = music[:2, src_from:src_from + n]
+        if story["music"].get("edit", True):
+            bed = arrange(bed, timeline)
     else:
         t = _t(timeline["duration"])[:total]
         bed += sum(np.sin(2 * np.pi * f * t) for f in (110, 164.8, 220)) * 0.08

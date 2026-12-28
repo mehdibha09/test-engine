@@ -21,6 +21,7 @@ python -m shorts brand                                # -> output/brand/ (YouTub
 | Command | What it does |
 |---|---|
 | `render <story> [--preview]` | animate, mix sound, encode |
+| `audio <story>` | export only the soundtrack to listen before rendering |
 | `stills <story>` | contact sheet of every scene |
 | `package <story>` | title options, description, tags, pinned comment, captions, thumbnails |
 | `brand` | avatar, banners, Facebook posts and launch docs from `brand/kit.json` |

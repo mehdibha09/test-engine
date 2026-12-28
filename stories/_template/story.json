@@ -11,7 +11,7 @@
     { "template": "montage", "seconds": 2.6, "transition": "flash", "caption": "THE WORK.|*AGAIN." },
     { "template": "start_line", "seconds": 3.0, "transition": "whip", "caption": "PLACE AND YEAR|*THE BIG CHANCE", "sfx": [ { "name": "heartbeat", "at": 0.1, "seconds": 2.4 }, { "name": "gun", "at": 2.55 } ] },
     { "template": "running", "seconds": 2.4, "transition": "whip", "caption": "IT WAS|*WORKING.", "sfx": [ { "name": "steps", "seconds": 2.4 } ] },
-    { "template": "injury", "seconds": 3.2, "snap_at": 0.55, "sfx_word": "POP!", "sfx_word_y": 1400, "caption": "THEN IT|!BROKE.", "caption_at": 1.2, "sfx": [ { "name": "snap", "at": 0.55, "gain": 1.4, "duck": 1.5 } ] },
+    { "template": "injury", "seconds": 3.2, "snap_at": 0.55, "sfx_word": "POP!", "sfx_word_y": 1400, "caption": "THEN IT|!BROKE.", "caption_at": 1.2, "sfx": [ { "name": "snap", "at": 0.55, "gain": 1.4 } ] },
     { "template": "closeup", "seconds": 2.8, "transition": "dip", "caption": "EVERYTHING.|!GONE.", "caption_y": 1430, "sfx": [ { "name": "heartbeat", "seconds": 2.6 } ] },
     { "template": "get_up", "seconds": 3.4, "caption": "BUT HE|*GOT UP.", "sfx": [ { "name": "riser", "at": 1.9, "seconds": 1.5 } ] },
     { "template": "stands_watch", "seconds": 1.9, "transition": "flash", "caption": "SOMEONE|*WAS WATCHING." },
