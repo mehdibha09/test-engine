@@ -1,0 +1,46 @@
+{
+  "name": "THEY GOT BACK UP",
+  "handle": "@TheyGotBackUp",
+  "tagline": "They fell. Watch what happened next.",
+  "youtube": {
+    "description": "They fell. Watch what happened next.\n\nTrue comeback stories from sport, illustrated and animated in under a minute: the fall, the choice, and the moment they got back up.\n\nNew Shorts every week. Who should we tell next? Leave the name in the comments.\n\nAnimations are artistic depictions, not real footage.",
+    "keywords": "they got back up, comeback stories, true stories, sports motivation, never give up, animated stories, olympic stories, motivation shorts",
+    "playlists": ["Comebacks in Sport", "Someone Stayed", "One Last Try"],
+    "settings": "Category: Sports | Language: English | Audience: not made for kids"
+  },
+  "facebook": {
+    "page_name": "They Got Back Up",
+    "username": "@TheyGotBackUp",
+    "category": "Video Creator",
+    "bio": "True comeback stories, animated. They fell. Watch what happened next.",
+    "about": "They Got Back Up tells true sport comeback stories as short illustrated animations: the fall, the choice and the moment someone stood up again. New Reels every week. Tell us whose story should be next. Animations are artistic depictions, not real footage.",
+    "posts": [
+      {"title": "1. Page launch (pin it)", "image": "post_launch_1080x1350.jpg", "text": "Everyone falls. These are the people who got back up. 🔥\n\nTrue comeback stories, illustrated and animated, in under a minute.\n\nFollow the page, then tell us: who should we tell first after Derek?\n\n#TheyGotBackUp #comeback #truestory"},
+      {"title": "2. Reel: upload the video file directly", "image": "reel_cover_1080x1920.jpg", "text": "One leg. 250 meters to go. Then someone came out of the stands. ❤️\n\nBarcelona 1992. Derek Redmond.\nWho would come out of the stands for you? Tag them.\n\n#TheyGotBackUp #DerekRedmond #nevergiveup #reels"},
+      {"title": "3. Follow-up photo post", "image": "post_quote_1080x1350.jpg", "text": "Official result: Did Not Finish.\nWhat people remember: he did.\n\nHave you ever finished something after it already looked lost? Tell us below. 👇\n\n#TheyGotBackUp #motivation"}
+    ]
+  },
+  "stories": [
+    ["Derek Redmond, 1992", "ONE LEG. 250 METERS TO GO.", "Video ready"],
+    ["Kerri Strug, 1996 vault", "ONE ANKLE. ONE JUMP.", "Idea"],
+    ["John Stephen Akhwari, 1968 marathon", "LAST PLACE. STILL RUNNING.", "Idea"],
+    ["Gabriela Andersen-Schiess, 1984 marathon", "HER BODY SAID NO.", "Idea"],
+    ["Heather Dorniden, 2008 indoor 600m", "SHE FELL. THEN SHE WON?", "Idea"],
+    ["Niki Lauda, 1976", "6 WEEKS AFTER THE FIRE.", "Idea"],
+    ["Wilma Rudolph", "THEY SAID SHE'D NEVER WALK.", "Idea"],
+    ["Jim Abbott, 1993 no-hitter", "ONE HAND. ZERO HITS.", "Idea"],
+    ["Bethany Hamilton", "SHE PADDLED BACK.", "Idea"],
+    ["Dick and Rick Hoyt", "HE PUSHED FOR 26 MILES.", "Idea"],
+    ["Vanderlei de Lima, 2004 marathon", "ATTACKED WHILE LEADING.", "Idea"],
+    ["Viewer's choice from comments", "YOU ASKED FOR THIS ONE.", "Idea"]
+  ],
+  "checklist": [
+    "Create the YouTube channel and claim the handle @TheyGotBackUp",
+    "Upload avatar, banner and video watermark; paste description and keywords",
+    "Create the Facebook Page, add profile photo and cover, claim the username",
+    "Upload the Derek Redmond video natively to both YouTube Shorts and Facebook Reels",
+    "Upload captions.en.srt on YouTube and pin the comment",
+    "Check music rights before using the music version",
+    "Add the YouTube link to the Facebook page and the Facebook link to the channel"
+  ]
+}

@@ -16,7 +16,7 @@ The true story:
 • Crowd of about 65,000 gave a standing ovation. Official result: Did Not Finish (outside assistance).
 
 Would you have got back up? Tell me below. 👇
-NEVER ERASED — One story. Thirty seconds. Never erased.
+THEY GOT BACK UP — They fell. Watch what happened next.
 
 Sources:
 https://en.wikipedia.org/wiki/Derek_Redmond
@@ -29,17 +29,17 @@ Animated illustration made for this channel. Characters are artistic depictions,
 ```
 
 ## Tags
-derek redmond, derek redmond story, he didn't finish alone, olympics, never erased, motivation, animation, true story, motivational animation, never give up, sports motivation, shorts
+derek redmond, derek redmond story, he didn't finish alone, olympics, they got back up, comeback story, motivation, animation, true story, motivational animation, never give up, sports motivation, shorts
 
 ## Pinned comment
 Who is the person who would jump the barrier for you? Tag them. ❤️
 
 ## Upload checklist
-- [ ] Upload `../derek-redmond.mp4` as a Short
+- [ ] Upload `../derek-redmond-no-copyright-audio.mp4` as a Short (safest), or `../derek-redmond.mp4` only if you have rights to the track
 - [ ] Thumbnail: frame 0 is built to be the cover (`thumbnail_A_hook.jpg`); on mobile you can pick a frame
 - [ ] Captions: upload `captions.en.srt`
 - [ ] Audience: not made for kids · Category: Sports · Language: English
-- [ ] Playlist: They Got Back Up
+- [ ] Playlist: Comebacks in Sport
 - [ ] Music: confirm you have the right to use "FUNK UNIVERSO (Instrumental - Super Slowed).mp3" (see docs/CHANNEL.md)
 - [ ] Check YouTube's altered/synthetic content question (this is clearly animated, not realistic footage)
 - [ ] Pin the comment, reply to the first comments

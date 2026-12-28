@@ -1,4 +1,4 @@
-# NEVER ERASED - shorts engine
+# THEY GOT BACK UP - shorts engine
 
 Turn one `story.json` and nine illustrations into an animated, beat-synced 1080x1920 Short
 with a complete YouTube upload package.
@@ -13,6 +13,7 @@ pip install -r requirements.txt
 python -m shorts fetch-music                          # your Google Drive tracks -> music/
 python -m shorts render derek-redmond                 # -> output/derek-redmond/derek-redmond.mp4
 python -m shorts package derek-redmond                # -> output/derek-redmond/youtube/
+python -m shorts brand                                # -> output/brand/ (YouTube + Facebook)
 ```
 
 ## Commands
@@ -21,7 +22,8 @@ python -m shorts package derek-redmond                # -> output/derek-redmond/
 |---|---|
 | `render <story> [--preview]` | animate, mix sound, encode |
 | `stills <story>` | contact sheet of every scene |
-| `package <story>` | title options, description, tags, pinned comment, captions, thumbnails, avatar, banner |
+| `package <story>` | title options, description, tags, pinned comment, captions, thumbnails |
+| `brand` | avatar, banners, Facebook posts and launch docs from `brand/kit.json` |
 | `new <slug>` | scaffold a story and its art prompts |
 | `study <urls or files>` | cuts, tempo, drop, contact sheet of reference videos |
 | `fetch-music` | download music (not stored in git for copyright reasons) |
@@ -40,7 +42,9 @@ docs/       STUDY.md · TEMPLATE.md · TOOLS.md · CHANNEL.md
 - [Study of the reference Shorts](docs/STUDY.md)
 - [Story template and how to make the next one](docs/TEMPLATE.md)
 - [Tools needed and used](docs/TOOLS.md)
-- [Channel package](docs/CHANNEL.md)
+- [YouTube channel package](docs/CHANNEL.md)
+- [Facebook package](docs/FACEBOOK.md)
+- [Calendar and launch checklist](docs/CALENDAR.md)
 
 ## Limits
 - Movement is 2D cut-out animation (pose swaps and mesh warping), not hand-drawn frame by frame.

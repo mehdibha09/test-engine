@@ -3,7 +3,7 @@ import argparse
 
 
 def main():
-    ap = argparse.ArgumentParser(prog="shorts", description="NEVER ERASED shorts engine")
+    ap = argparse.ArgumentParser(prog="shorts", description="THEY GOT BACK UP shorts engine")
     sub = ap.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("render", help="render a story to MP4")
     r.add_argument("story")
@@ -15,6 +15,7 @@ def main():
     s.add_argument("--out", default="stills.jpg")
     p = sub.add_parser("package", help="thumbnail, title, description, tags, captions, channel art")
     p.add_argument("story")
+    sub.add_parser("brand", help="YouTube + Facebook art and launch docs")
     n = sub.add_parser("new", help="scaffold a new story + art prompts")
     n.add_argument("slug")
     n.add_argument("--title", default="Your 3-5 Word Title")
@@ -41,6 +42,10 @@ def main():
         from .package import build
 
         build(a.story)
+    elif a.cmd == "brand":
+        from .brand import build
+
+        build()
     elif a.cmd == "new":
         from .new_story import create
 

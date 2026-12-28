@@ -1,9 +1,24 @@
 {
-  "name": "NEVER ERASED",
-  "handle": "@Mehdi_bha009",
-  "tagline": "One story. Thirty seconds. Never erased.",
+  "name": "THEY GOT BACK UP",
+  "handle": "@TheyGotBackUp",
+  "tagline": "They fell. Watch what happened next.",
   "category": "Sports",
   "language": "en",
-  "base_tags": ["never erased", "motivation", "animation", "true story", "motivational animation", "never give up", "sports motivation", "shorts"],
-  "base_hashtags": ["#shorts", "#motivation", "#animation", "#nevergiveup"]
+  "base_tags": [
+    "they got back up",
+    "comeback story",
+    "motivation",
+    "animation",
+    "true story",
+    "motivational animation",
+    "never give up",
+    "sports motivation",
+    "shorts"
+  ],
+  "base_hashtags": [
+    "#shorts",
+    "#motivation",
+    "#animation",
+    "#nevergiveup"
+  ]
 }

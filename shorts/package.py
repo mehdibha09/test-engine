@@ -1,12 +1,10 @@
-"""YouTube package: thumbnails, metadata, captions, avatar and banner."""
+"""YouTube package: thumbnails, metadata, captions."""
 import json
 import re
 
 import cv2
 import numpy as np
 
-from . import fx, text
-from .assets import blit
 from .config import FPS, H, OUTPUT, W, channel
 from .render import _CTX, frame_at, setup
 
@@ -33,34 +31,9 @@ def _scene_frame(name, where=0.7):
     return None
 
 
-def _banner(art, info):
-    bg = art.bg("track")
-    scale = 2560 / bg.shape[1]
-    wide = cv2.resize(bg, None, fx=scale, fy=scale, interpolation=cv2.INTER_CUBIC)
-    top = int(np.clip(wide.shape[0] * 0.40 - 660, 0, wide.shape[0] - 1440))
-    canvas = wide[top:top + 1440].astype(np.float32) * 0.62
-    # text lives inside YouTube's 1546x423 safe area in the centre
-    name = text.word_image(info["name"], 210, text.CREAM)
-    line = text.word_image(info["tagline"].upper(), 66, text.GOLD)
-    for layer, cy in ((name, 660), (line, 850)):
-        text._paste(canvas, layer, (2560 - layer.shape[1]) / 2, cy - layer.shape[0] / 2)
-    return np.clip(canvas, 0, 255).astype(np.uint8)
-
-
-def _avatar(art):
-    canvas = np.zeros((800, 800, 3), np.float32)
-    yy, xx = np.mgrid[0:800, 0:800]
-    d = np.clip(np.hypot(xx - 400, yy - 330) / 520, 0, 1)[..., None]
-    canvas[:] = np.array([255, 176, 60]) * (1 - d) + np.array([90, 22, 14]) * d
-    face = art.single("face")
-    blit(canvas, face, 400, 455, 930, anchor="center")
-    return np.clip(canvas, 0, 255).astype(np.uint8)
-
-
 def build(slug):
     story, timeline = setup(slug)
     info = channel()
-    art = _CTX["art"]
     out = OUTPUT / slug / "youtube"
     out.mkdir(parents=True, exist_ok=True)
 
@@ -70,8 +43,6 @@ def build(slug):
     for name, img in thumbs.items():
         if img is not None:
             _save(out / name, img)
-    _save(out / "channel_banner_2560x1440.jpg", _banner(art, info))
-    _save(out / "channel_avatar_800.jpg", _avatar(art))
 
     srt, n = [], 1
     for s in timeline["scenes"]:
@@ -114,7 +85,7 @@ def build(slug):
         "pinned_comment": meta.get("pinned_comment", "Who is the person who would jump the barrier for you? Tag them. ❤️"),
         "category": info["category"], "language": info["language"], "made_for_kids": False,
         "video": f"{slug}.mp4", "duration_seconds": round(timeline["duration"], 1),
-        "playlist": meta.get("playlist", "They Got Back Up"), "music_used": timeline["track"],
+        "playlist": meta.get("playlist", "Comebacks in Sport"), "music_used": timeline["track"],
     }
     (out / "metadata.json").write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
     checklist = f"""# Upload package: {titles[0]}
@@ -134,7 +105,7 @@ def build(slug):
 {data['pinned_comment']}
 
 ## Upload checklist
-- [ ] Upload `../{slug}.mp4` as a Short
+- [ ] Upload `../{slug}.mp4` as a Short (only with music you have rights to; otherwise render with an empty music/ folder)
 - [ ] Thumbnail: frame 0 is built to be the cover (`thumbnail_A_hook.jpg`); on mobile you can pick a frame
 - [ ] Captions: upload `captions.en.srt`
 - [ ] Audience: not made for kids · Category: {info['category']} · Language: English

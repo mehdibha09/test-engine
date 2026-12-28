@@ -80,17 +80,20 @@ def render(slug, workers=None, preview=False):
     target = out_dir / f"{slug}.mp4"
     scale = ["-vf", "scale=540:960"] if preview else []
     cmd = [ffmpeg(), "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-           "-i", "-", "-i", str(wav), *scale, "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-maxrate", "6M",
+           "-i", "-", "-i", str(wav), *scale, "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-threads", "2", "-maxrate", "6M",
            "-bufsize", "12M", "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-14:TP=-1.2:LRA=11", "-ar", "48000",
-           "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(target)]
+           "-c:a", "aac", "-b:a", "192k", "-t", f"{frames / FPS:.3f}", "-movflags", "+faststart", str(target)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     workers = workers or max(1, min(mp.cpu_count(), 4))
     ctx = mp.get_context("fork")
     with ctx.Pool(workers, initializer=_init) as pool:
-        for n, frame in enumerate(pool.imap(frame_at, range(frames), chunksize=3)):
-            proc.stdin.write(frame.tobytes())
-            if n % 150 == 0:
-                print(f"  frame {n}/{frames}", flush=True)
+        # small batches: an unbounded imap queues raw frames and runs out of memory on small machines
+        batch = workers * 4
+        for first in range(0, frames, batch):
+            for n, frame in enumerate(pool.map(frame_at, range(first, min(first + batch, frames))), first):
+                proc.stdin.write(frame.tobytes())
+                if n % 150 == 0:
+                    print(f"  frame {n}/{frames}", flush=True)
     proc.stdin.close()
     if proc.wait():
         raise RuntimeError("ffmpeg failed")
