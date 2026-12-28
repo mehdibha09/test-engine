@@ -1,0 +1,26 @@
+{
+  "slug": "_template",
+  "title": "3 To 5 Words",
+  "hook": "SHORT LINE.|SECOND LINE|!PUNCH.",
+  "hero": "Full Name",
+  "topic": "Sport",
+  "music": { "file": "FUNK UNIVERSO (Instrumental - Super Slowed).mp3", "volume": 0.9 },
+  "scenes": [
+    { "template": "hook_ground", "seconds": 2.2, "hook": "SHORT LINE.|SECOND LINE|!PUNCH.", "sfx": [ { "name": "boom" } ] },
+    { "template": "flashback", "seconds": 2.5, "transition": "dip", "caption": "WHERE IT|*WENT WRONG.", "sfx": [ { "name": "whoosh", "at": -0.25 } ] },
+    { "template": "montage", "seconds": 2.6, "transition": "flash", "caption": "THE WORK.|*AGAIN." },
+    { "template": "start_line", "seconds": 3.0, "transition": "whip", "caption": "PLACE AND YEAR|*THE BIG CHANCE", "sfx": [ { "name": "heartbeat", "at": 0.1, "seconds": 2.4 }, { "name": "gun", "at": 2.55 } ] },
+    { "template": "running", "seconds": 2.4, "transition": "whip", "caption": "IT WAS|*WORKING.", "sfx": [ { "name": "steps", "seconds": 2.4 } ] },
+    { "template": "injury", "seconds": 3.2, "snap_at": 0.55, "sfx_word": "POP!", "sfx_word_y": 1400, "caption": "THEN IT|!BROKE.", "caption_at": 1.2, "sfx": [ { "name": "snap", "at": 0.55, "gain": 1.4, "duck": 1.5 } ] },
+    { "template": "closeup", "seconds": 2.8, "transition": "dip", "caption": "EVERYTHING.|!GONE.", "caption_y": 1430, "sfx": [ { "name": "heartbeat", "seconds": 2.6 } ] },
+    { "template": "get_up", "seconds": 3.4, "caption": "BUT HE|*GOT UP.", "sfx": [ { "name": "riser", "at": 1.9, "seconds": 1.5 } ] },
+    { "template": "stands_watch", "seconds": 1.9, "transition": "flash", "caption": "SOMEONE|*WAS WATCHING." },
+    { "template": "mentor_runs", "seconds": 2.3, "transition": "whip", "drop": true, "caption": "*WHO.", "caption_size": 200, "sfx": [ { "name": "boom" }, { "name": "whoosh", "at": -0.25 } ] },
+    { "template": "walk_together", "seconds": 4.2, "transition": "flash", "caption": "\"THE LINE THEY|*SAID.\"", "sfx": [ { "name": "crowd", "at": 1.0, "seconds": 3.4, "gain": 0.55 } ] },
+    { "template": "embrace", "seconds": 2.5, "transition": "dip", "caption": "QUIET|*PAYOFF." },
+    { "template": "ovation", "seconds": 2.3, "caption": "THE WORLD|*STOOD UP.", "sfx": [ { "name": "crowd", "seconds": 2.5 } ] },
+    { "template": "finish", "seconds": 3.6, "stamp": "THE VERDICT", "answer": "THE|*TRUTH.", "stamp_at": 0.25, "answer_at": 1.6, "sfx": [ { "name": "boom", "at": 0.25, "duck": 0.9 }, { "name": "ting", "at": 1.6 } ] }
+  ],
+  "facts": [ "One verified fact per line." ],
+  "sources": [ "https://..." ]
+}

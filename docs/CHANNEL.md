@@ -1,47 +1,45 @@
-# Which channel?
+# YouTube channel package: NEVER ERASED (@Mehdi_bha009)
 
-## Recommendation: keep your channel, NEVER ERASED (@Mehdi_bha009)
+Keep your existing channel. Art files (avatar, banner, thumbnails) are in `output/<story>/youtube/`.
 
-- It already has a short near 700K views and about 398 subscribers.
-- It already has a clear identity: "One story. Thirty seconds. Never erased. Stick figures. No voices."
-- The engine is built around that identity. A new channel would restart from zero for no gain.
-
-Small improvements:
-1. Use one handle everywhere. The videos say `@NeverErasedVisuals`, the channel URL is `@Mehdi_bha009`.
-   If `@NeverErasedVisuals` or `@NeverErased` is free, change the handle (check in YouTube Studio → Customisation).
-2. Keep one hero: white head, dark body, orange scarf, gold cracks.
-3. Stop mixing formats for a while (split screens, "which one?" quizzes). Test the story formula 8-10 times.
-
-Channel description (ready to paste):
+## About (paste into YouTube Studio)
 
 > One story. Thirty seconds. Never erased.
-> Stick figures. No voices. The cracks turn to gold.
-> New story every few days.
+> True comeback stories, illustrated and animated. The fall, the choice, and the moment they got back up.
+> New story every week. Who should we tell next? Comment below.
 
-### Only if you insist on a second channel
-Name ideas (availability NOT checked): **Golden Cracks**, **Scarred in Gold**, **The Orange Scarf**,
-**Unerased**, **One More Step**.
+Keywords: `motivation, true stories, animation, sports motivation, never give up, comeback stories`
 
-## First 8 uploads
+## Playlists
+1. **They Got Back Up** (sport comebacks)
+2. **Someone Stayed** (parents, coaches, rivals who helped)
+3. **One Last Try** (final chance stories)
 
-| # | Template | Hook | Burdens / number |
-|---|---|---|---|
-| 1 | Hidden Weight | THEY CALLED HIM SLOW. | DEBT, DOUBT, GRIEF |
-| 2 | Quit Bell | ONE RING AND THE PAIN STOPS. | night 97 |
-| 3 | Hidden Weight | THEY CALLED HER LAZY. | TWO JOBS, NO SLEEP |
-| 4 | Day 1 → 365 | 0 VIEWS. DAY ONE. | 365 videos |
-| 5 | Guess Who | WATCH WHO WALKS OUT. | day 200 |
-| 6 | Hidden Weight | THEY LAUGHED AT HIM. | SHAME, FEAR |
-| 7 | Quit Bell | ONE TAP AND HE CAN SLEEP. | night 41 |
-| 8 | Day 1 → 365 | 1 CUSTOMER. YEAR ONE. | 1,000 |
+## Routine
+- Post 3 per week for 4 weeks at the same hour, then keep the hour your own analytics favours.
+- Watch "viewed vs swiped away" and the retention curve. If the first 2 s drop hard, change only the hook.
+- Reply to early comments and pin a question.
+- Change one thing per upload (hook, title or song) so you learn which one mattered.
 
-## Upload checklist
-- [ ] Watch once without sound: is the story clear?
-- [ ] Frame 0 is readable on a phone (it is your cover).
-- [ ] 25-35 seconds.
-- [ ] Title = curiosity, not summary. 2-3 hashtags.
-- [ ] Pin a comment with the closing question.
-- [ ] Music is engine, YouTube Audio Library, or licensed.
-- [ ] Change the story, place and burdens each time. YouTube's inauthentic-content rule targets
-      mass-produced template videos, so a template is a skeleton, not the video.
-- [ ] After 48 h note "viewed vs swiped away" and average percentage viewed.
+## Next 10 stories (check every fact before producing)
+| Story | Hook idea |
+|---|---|
+| Kerri Strug, 1996 vault | ONE ANKLE. ONE JUMP. |
+| John Stephen Akhwari, 1968 marathon | LAST PLACE. STILL RUNNING. |
+| Gabriela Andersen-Schiess, 1984 marathon | HER BODY SAID NO. |
+| Heather Dorniden, 2008 indoor 600m | SHE FELL. THEN SHE WON? |
+| Niki Lauda, 1976 | 6 WEEKS AFTER THE FIRE. |
+| Wilma Rudolph | THEY SAID SHE'D NEVER WALK. |
+| Jim Abbott, 1993 no-hitter | ONE HAND. ZERO HITS. |
+| Bethany Hamilton | SHE PADDLED BACK. |
+| Dick and Rick Hoyt | HE PUSHED FOR 26 MILES. |
+| Vanderlei de Lima, 2004 marathon | ATTACKED WHILE LEADING. |
+
+## Before you publish: rights and honesty
+- **Music:** the Drive tracks appear to be other artists' songs or remixes. Without a licence you can get a
+  Content ID claim, lost revenue or a block. Safest: use a licensed track, or the YouTube Audio Library.
+- **Real people:** the sample uses stylised, unofficial depictions with no team, sponsor or Olympic logos.
+  Do not imply endorsement, and do not invent quotes (the walk quote follows the wording reported by Britannica).
+- **Do not copy** VictoryPeak's artwork, titles or lettering one-to-one. This engine uses the genre's
+  grammar with your own stories and art.
+- **Reused content:** monetisation reviewers look for original work. Write your own stories and vary scenes.

@@ -1,0 +1,267 @@
+{
+  "scenes": [
+    {
+      "template": "hook_ground",
+      "seconds": 1.8857142857142861,
+      "hook": "ONE LEG.|250 METERS|!TO GO.",
+      "sfx": [
+        {
+          "name": "boom",
+          "at": 0.0,
+          "gain": 0.9
+        }
+      ],
+      "start": 0.0
+    },
+    {
+      "template": "flashback",
+      "seconds": 2.623854875283449,
+      "transition": "dip",
+      "caption": "1988. OUT MINUTES|*BEFORE HIS RACE.",
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": -0.25
+        }
+      ],
+      "start": 1.8857142857142861
+    },
+    {
+      "template": "montage",
+      "seconds": 2.6006349206349206,
+      "transition": "flash",
+      "caption": "SURGERY. REHAB.|*REPEAT.",
+      "caption_size": 132,
+      "sfx": [
+        {
+          "name": "boom",
+          "at": 0.0,
+          "gain": 0.45
+        }
+      ],
+      "start": 4.509569160997735,
+      "beat": 0.6385487528344671
+    },
+    {
+      "template": "start_line",
+      "seconds": 3.1579138321995437,
+      "transition": "whip",
+      "caption": "BARCELONA 1992|*OLYMPIC SEMI-FINAL",
+      "sfx": [
+        {
+          "name": "heartbeat",
+          "at": 0.1,
+          "seconds": 2.4
+        },
+        {
+          "name": "gun",
+          "at": 2.55,
+          "gain": 0.9
+        }
+      ],
+      "start": 7.110204081632656
+    },
+    {
+      "template": "running",
+      "seconds": 2.2639455782312936,
+      "transition": "whip",
+      "caption": "AND HE WAS|*FLYING.",
+      "caption_size": 146,
+      "sfx": [
+        {
+          "name": "steps",
+          "at": 0.0,
+          "seconds": 2.4
+        }
+      ],
+      "start": 10.2681179138322
+    },
+    {
+      "template": "injury",
+      "seconds": 3.12308390022676,
+      "transition": "punch",
+      "snap_at": 0.55,
+      "sfx_word": "POP!",
+      "sfx_word_y": 1400,
+      "caption": "HIS HAMSTRING|!TORE.",
+      "caption_at": 1.2,
+      "caption_size": 140,
+      "sfx": [
+        {
+          "name": "steps",
+          "at": 0.0,
+          "seconds": 0.55
+        },
+        {
+          "name": "snap",
+          "at": 0.55,
+          "gain": 1.4,
+          "duck": 1.5
+        },
+        {
+          "name": "ting",
+          "at": 0.8,
+          "gain": 0.5
+        }
+      ],
+      "start": 12.532063492063493
+    },
+    {
+      "template": "closeup",
+      "seconds": 3.1695238095238096,
+      "transition": "dip",
+      "caption": "FOUR YEARS.|!GONE.",
+      "caption_y": 1430,
+      "caption_size": 140,
+      "sfx": [
+        {
+          "name": "heartbeat",
+          "at": 0.1,
+          "seconds": 2.6
+        }
+      ],
+      "start": 15.655147392290253
+    },
+    {
+      "template": "get_up",
+      "seconds": 3.4365532879818588,
+      "transition": "punch",
+      "caption": "HE REFUSED THE|*STRETCHER.",
+      "sfx": [
+        {
+          "name": "boom",
+          "at": 1.43,
+          "gain": 0.6
+        },
+        {
+          "name": "riser",
+          "at": 1.9,
+          "seconds": 1.5
+        }
+      ],
+      "start": 18.824671201814063
+    },
+    {
+      "template": "stands_watch",
+      "seconds": 1.7387755102040785,
+      "transition": "flash",
+      "caption": "ONE MAN COULDN'T|*JUST WATCH.",
+      "sfx": [
+        {
+          "name": "whoosh",
+          "at": -0.2
+        }
+      ],
+      "start": 22.26122448979592
+    },
+    {
+      "template": "mentor_runs",
+      "seconds": 2.2898866213151976,
+      "transition": "whip",
+      "drop": true,
+      "caption": "*HIS DAD.",
+      "caption_size": 230,
+      "caption_y": 420,
+      "sfx": [
+        {
+          "name": "boom",
+          "at": 0.0
+        },
+        {
+          "name": "whoosh",
+          "at": -0.25
+        },
+        {
+          "name": "steps",
+          "at": 0.0,
+          "seconds": 2.3
+        }
+      ],
+      "start": 24.0
+    },
+    {
+      "template": "walk_together",
+      "seconds": 4.411791383219949,
+      "transition": "flash",
+      "caption": "\"WE'LL FINISH IT|*TOGETHER.\"",
+      "caption_y": 270,
+      "sfx": [
+        {
+          "name": "crowd",
+          "at": 1.0,
+          "seconds": 3.4,
+          "gain": 0.55
+        }
+      ],
+      "start": 26.289886621315198
+    },
+    {
+      "template": "embrace",
+      "seconds": 2.368435374149662,
+      "transition": "dip",
+      "caption": "HIS SON BROKE DOWN.|*DAD HELD ON.",
+      "caption_size": 108,
+      "sfx": [
+        {
+          "name": "crowd",
+          "at": 0.0,
+          "seconds": 2.6,
+          "gain": 0.45
+        }
+      ],
+      "start": 30.701678004535147
+    },
+    {
+      "template": "ovation",
+      "seconds": 2.043356009070294,
+      "transition": "punch",
+      "caption": "65,000 PEOPLE|*STOOD UP.",
+      "caption_size": 140,
+      "sfx": [
+        {
+          "name": "crowd",
+          "at": 0.0,
+          "seconds": 2.5,
+          "gain": 1.1
+        },
+        {
+          "name": "boom",
+          "at": 0.0,
+          "gain": 0.5
+        }
+      ],
+      "start": 33.07011337868481
+    },
+    {
+      "template": "finish",
+      "seconds": 3.7865306122448956,
+      "transition": "punch",
+      "stamp": "DID NOT FINISH",
+      "answer": "BUT HE|*FINISHED.",
+      "stamp_at": 0.25,
+      "answer_at": 1.6,
+      "sfx": [
+        {
+          "name": "boom",
+          "at": 0.25,
+          "duck": 0.9
+        },
+        {
+          "name": "crowd",
+          "at": 1.6,
+          "seconds": 2.0,
+          "gain": 0.7
+        },
+        {
+          "name": "ting",
+          "at": 1.6
+        }
+      ],
+      "start": 35.1134693877551
+    }
+  ],
+  "duration": 38.9,
+  "offset": 16.4,
+  "tempo": 93.96306818181819,
+  "track": "FUNK UNIVERSO (Instrumental - Super Slowed).mp3"
+}

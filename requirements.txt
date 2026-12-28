@@ -1,0 +1,8 @@
+numpy
+scipy
+opencv-python-headless
+pillow
+librosa
+imageio-ffmpeg
+gdown
+yt-dlp[default]

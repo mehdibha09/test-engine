@@ -1,0 +1,67 @@
+{
+  "slug": "derek-redmond",
+  "title": "He Didn't Finish Alone",
+  "hook": "ONE LEG.|250 METERS|!TO GO.",
+  "hero": "Derek Redmond",
+  "topic": "Olympics",
+  "music": {
+    "file": "FUNK UNIVERSO (Instrumental - Super Slowed).mp3",
+    "volume": 0.9
+  },
+  "scenes": [
+    { "template": "hook_ground", "seconds": 2.2, "hook": "ONE LEG.|250 METERS|!TO GO.",
+      "sfx": [ { "name": "boom", "at": 0.0, "gain": 0.9 } ] },
+
+    { "template": "flashback", "seconds": 2.5, "transition": "dip", "caption": "1988. OUT MINUTES|*BEFORE HIS RACE.",
+      "sfx": [ { "name": "whoosh", "at": -0.25 } ] },
+
+    { "template": "montage", "seconds": 2.6, "transition": "flash", "caption": "SURGERY. REHAB.|*REPEAT.", "caption_size": 132,
+      "sfx": [ { "name": "boom", "at": 0.0, "gain": 0.45 } ] },
+
+    { "template": "start_line", "seconds": 3.0, "transition": "whip", "caption": "BARCELONA 1992|*OLYMPIC SEMI-FINAL",
+      "sfx": [ { "name": "heartbeat", "at": 0.1, "seconds": 2.4 }, { "name": "gun", "at": 2.55, "gain": 0.9 } ] },
+
+    { "template": "running", "seconds": 2.4, "transition": "whip", "caption": "AND HE WAS|*FLYING.", "caption_size": 146,
+      "sfx": [ { "name": "steps", "at": 0.0, "seconds": 2.4 } ] },
+
+    { "template": "injury", "seconds": 3.2, "transition": "punch", "snap_at": 0.55, "sfx_word": "POP!", "sfx_word_y": 1400,
+      "caption": "HIS HAMSTRING|!TORE.", "caption_at": 1.2, "caption_size": 140,
+      "sfx": [ { "name": "steps", "at": 0.0, "seconds": 0.55 }, { "name": "snap", "at": 0.55, "gain": 1.4, "duck": 1.5 }, { "name": "ting", "at": 0.8, "gain": 0.5 } ] },
+
+    { "template": "closeup", "seconds": 2.8, "transition": "dip", "caption": "FOUR YEARS.|!GONE.", "caption_y": 1430, "caption_size": 140,
+      "sfx": [ { "name": "heartbeat", "at": 0.1, "seconds": 2.6 } ] },
+
+    { "template": "get_up", "seconds": 3.4, "transition": "punch", "caption": "HE REFUSED THE|*STRETCHER.",
+      "sfx": [ { "name": "boom", "at": 1.43, "gain": 0.6 }, { "name": "riser", "at": 1.9, "seconds": 1.5 } ] },
+
+    { "template": "stands_watch", "seconds": 1.9, "transition": "flash", "caption": "ONE MAN COULDN'T|*JUST WATCH.",
+      "sfx": [ { "name": "whoosh", "at": -0.2 } ] },
+
+    { "template": "mentor_runs", "seconds": 2.3, "transition": "whip", "drop": true, "caption": "*HIS DAD.", "caption_size": 230, "caption_y": 420,
+      "sfx": [ { "name": "boom", "at": 0.0 }, { "name": "whoosh", "at": -0.25 }, { "name": "steps", "at": 0.0, "seconds": 2.3 } ] },
+
+    { "template": "walk_together", "seconds": 4.2, "transition": "flash", "caption": "\"WE'LL FINISH IT|*TOGETHER.\"", "caption_y": 270,
+      "sfx": [ { "name": "crowd", "at": 1.0, "seconds": 3.4, "gain": 0.55 } ] },
+
+    { "template": "embrace", "seconds": 2.5, "transition": "dip", "caption": "HIS SON BROKE DOWN.|*DAD HELD ON.", "caption_size": 108,
+      "sfx": [ { "name": "crowd", "at": 0.0, "seconds": 2.6, "gain": 0.45 } ] },
+
+    { "template": "ovation", "seconds": 2.3, "transition": "punch", "caption": "65,000 PEOPLE|*STOOD UP.", "caption_size": 140,
+      "sfx": [ { "name": "crowd", "at": 0.0, "seconds": 2.5, "gain": 1.1 }, { "name": "boom", "at": 0.0, "gain": 0.5 } ] },
+
+    { "template": "finish", "seconds": 3.6, "transition": "punch", "stamp": "DID NOT FINISH", "answer": "BUT HE|*FINISHED.",
+      "stamp_at": 0.25, "answer_at": 1.6,
+      "sfx": [ { "name": "boom", "at": 0.25, "duck": 0.9 }, { "name": "crowd", "at": 1.6, "seconds": 2.0, "gain": 0.7 }, { "name": "ting", "at": 1.6 } ] }
+  ],
+  "facts": [
+    "Seoul 1988: withdrew minutes before his first-round heat (Achilles injury).",
+    "Barcelona, 3 August 1992, 400m semi-final: hamstring tore with roughly 250m left.",
+    "He waved off the stretcher and continued; his father Jim came out of the stands and helped him to the finish.",
+    "Crowd of about 65,000 gave a standing ovation. Official result: Did Not Finish (outside assistance)."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Derek_Redmond",
+    "https://www.olympics.com/en/athletes/derek-redmond",
+    "https://www.theguardian.com/sport/2007/jan/07/athletics.features1"
+  ]
+}

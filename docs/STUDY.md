@@ -1,115 +1,61 @@
-# Study of the reference shorts
+# Study of the 5 reference Shorts
 
-Captured with `yt-dlp` (view counts are a snapshot taken during the study, late December 2026).
-Method: 1 frame per second contact sheets of every video, 4 frames per second for the first 3 s,
-ffmpeg scene-change detection, EBU R128 loudness, and YouTube auto-captions.
+## What this study is based on (read first)
 
-**Limits.** I could not listen to the audio: statements about sound come from captions and loudness
-meters. Retention graphs are private, so "why it worked" is interpretation. The sample is small.
+YouTube blocked video download from the build server (HTTP 429, "Sign in to confirm you're not a bot"),
+with every yt-dlp player client tried. What **was** available: the public title and channel name, the
+1080x1920 cover, and YouTube's auto-generated frames from inside each video (about 4 distinct moments per Short).
 
-## The six VictoryPeak shorts (8.75K subscribers)
-
-| Short | ID | Uploaded | Views | Likes | Like rate | Length | Scene changes* | Loudness |
-|---|---|---|---|---|---|---|---|---|
-| Never Give Up | baMwZD7Tink | Dec 20 | 2,564,520 | 36,862 | 1.4% | 55s | 22 | -4.2 LUFS |
-| One Ring and the Pain Stops | dElqN1jWfQ4 | Dec 24 | 699,994 | 17,588 | 2.5% | 60s | 31 | -7.2 |
-| Who's Inside You? | W7ADQ1h1ZuE | Dec 19 | 428,464 | 5,565 | 1.3% | 51s | 22 | -12.0 |
-| One Round Left | 2tyr42rfzG0 | Dec 23 | 406,138 | 6,786 | 1.7% | 55s | 9 | -4.2 |
-| There Was No Way Out | Sktw77x2T0s | Dec 27 | 154,957 | 2,509 | 1.6% | 60s | 42 | -8.1 |
-| One Miss Changes Nothing | XMWLmYrZRSA | Dec 26 | 7,356 | 196 | 2.7% | 39s | 32 | -6.0 |
-
-\* automatic detection; a flash can count twice, and continuous camera moves count as none.
-
-All: 1080p-class vertical, 60 fps, no narration detected in captions (music, breathing, short exclamations),
-handle watermark in the lower third, "fan-made animation" disclaimer where a real person is portrayed.
-
-## Video by video
-
-### 1. Never Give Up (David Goggins)
-| Time | What is on screen |
+| Seen directly | Not verified |
 |---|---|
-| 0-2.5s | Giant "EVERYONE STOPS" behind a line of runners at sunset. One runner walks into the lens; his shoe wipes the frame. |
-| 2.5-5s | Heavy man fails on a pull-up bar in a bright gym. |
-| 5-15s | Dark garage gym, record board "4,020" next to a counter: 0 → 108 → 3,53x. Side, front and close angles. |
-| 15-23s | Flashback: boat carried in surf, wave hits, hand with torn blisters, white flash, underwater. |
-| 23-34s | Heavy silhouette walking, then a night-shift kitchen. Slow push into the face. |
-| 34-37s | Black. "NEVER" / "GIVE" slam over the gripping hand, fingers returning one by one. |
-| 38-47s | Counter 4,017 → 4,020 (close-up) → 4,021 → 4,030. |
-| 47-54s | Collapse, stand, slow push on his back, lights dim. |
+| Art style, colour, framing, hook lettering, watermark, titles, covers | Duration, cut timing, how things move, music, sound effects, voice, descriptions, tags, view counts |
 
-### 2. One Ring and the Pain Stops
-| Time | What is on screen |
-|---|---|
-| 0-2s | "WHY DOESN'T HE STOP?" painted on the road; camera tilts from top view to ground level. |
-| 2-10s | Desert run, water poured on him, drone shots. |
-| 10-19s | POV: vision blurs, hands on asphalt, eyelids close (iris transition). |
-| 19-33s | Flashback: the quit bell at night, taping a broken foot. |
-| 33-40s | "RING TO QUIT". His own POV hand reaches for the bell and hovers about 3 s. |
-| 40-52s | Fist breaks the ground, then a montage of changing landscapes, one per second. |
-| 53-60s | "STAY HARD" banner, finish tape, "NEVER STOP", and back to the opening road (**loop**). |
+Anything about motion or audio below is **our design choice**, not a measurement of their videos.
+To get the measured numbers, run this on your own computer:
 
-### 3. Who's Inside You? (stickman, closest to your style)
-| Time | What is on screen |
-|---|---|
-| 0-2.3s | "GUESS WHO." A faceless stickman whose head cracks while you watch. |
-| 2.4-19s | Life story with one small caption per scene: "AGE 6. NIGHT SHIFT.", "HE STUTTERED.", "297 LBS." |
-| 19-28s | "HELL WEEK 1 / 2 / 3" with one injury per line. |
-| 28-37s | "MILE 26 → 93", cracks spreading, collapse, "WHO ARE YOU?" |
-| 37-40s | Shell shatters into the illustrated person. Name reveal. |
-| 40-47s | Proof montage: 135 miles, 4,030 pull-ups. |
-| 48-51s | "WHO'S INSIDE YOU?" and back to the blank stickman (**loop**). |
+```bash
+python -m shorts study https://www.youtube.com/shorts/Sktw77x2T0s https://www.youtube.com/shorts/XMWLmYrZRSA \
+  https://www.youtube.com/shorts/dElqN1jWfQ4 https://www.youtube.com/shorts/2tyr42rfzG0 \
+  https://www.youtube.com/shorts/baMwZD7Tink --cookies-from-browser chrome
+```
+It writes cut times, average shot length, tempo, cuts-on-beat % and a contact sheet for each.
 
-### 4. One Round Left (Mike Tyson)
-Opens inside a fight (punches already flying, no text), wipes to childhood with pigeons, bully, coach,
-amateur ring, a blink transition, then the title fight and crowd. Few hard cuts: the camera and foreground
-objects (a glove, a shirt, a curtain) carry each transition.
+## Short by short (all by **VictoryPeak**, @VictoryPeakAnimate)
 
-### 5. There Was No Way Out (Aron Ralston)
-0-2s "WHOLE OR ALIVE?" lettered on the desert floor, a crack splits the words. 2-12s the fall and the boulder.
-13-22s trapped, zoom out to the map: "NOBODY KNEW HE WAS HERE". 25-40s attempts with rope and knife,
-eyes in the blade reflection. 40-43s silhouettes. 44-54s walk out and helicopter. 55-60s later climb,
-"YOU ARE THE WAY OUT." carved in snow.
-
-### 6. One Miss Changes Nothing (Ronaldo) - the weak one
-0-8s a back and a face in the dark, no text, little motion. Then stadium dribbling, "GREATEST OF ALL TIME"
-flashes, bicycle kick. No question, no stakes, no visible struggle.
-
-## Patterns across the strong ones
-
-1. **Frame 0 already says something**: giant words, or action already in progress.
-2. **The hook is part of the world** (on the road, behind runners) and the camera moves through it.
-3. **One measurable thing** that climbs: reps, miles, weight, weeks.
-4. **A visible quit option** (bell, collapse) and a long pause right before the decision.
-5. **Silence tells the story**: no voice-over, very short text.
-6. **Loop or echo** at the end: the last image returns to the first.
-7. Transitions are physical: shoe wipe, blink, flash, a foreground object.
-
-## Your channel: NEVER ERASED (about 398 subscribers)
-
-| Short | Views | Likes | Length |
+| Title | Opening image | Frames seen inside | What it teaches |
 |---|---|---|---|
-| They Called Him Weak… Then They Saw What He Was Carrying | **695,544** | 4,392 | 28s |
-| He Fought His Biggest Enemy… Himself | 1,839 | 85 | 29s |
-| Which Tower Stands? | 1,494 | 15 | 49s |
-| He Quit One Meter Before the Water | 1,422 | 16 | 53s |
-| 0 views, 0 likes, and he still showed up | 1,338 | 18 | 35s |
-| Which Side Are You On? | 1,259 | 12 | 29s |
-| Don't wait for January 1. Start today. | 882 | 6 | 28s |
+| There Was No Way Out | "WHOLE OR ALIVE?" painted on desert ground beside a huge crevice; a foot at the bottom edge | man trapped by a boulder in a red slot canyon; climber in orange raising his arm on snow | The hook is a **choice question** that is part of the landscape |
+| One Miss Changes Nothing | back of a red **7** shirt under one spotlight | same player's face under top light; side close-up in stadium; bicycle kick | Hide the face first, then reveal, then the big action |
+| One Ring and the Pain Stops | huge "WHY DOESN'T HE STOP?" with a tiny runner on the letters | ambulance pouring water on him; night scene with a bell under a lamp; shouting close-up with "STAY HARD" | Hook question + tiny hero; bell = visible temptation to quit |
+| One Round Left | boxer mid-punch, crowd signs, coloured spotlights | young boxer in headgear; a child with a floating feather; an older man in a suit | Peak first, then flash back to childhood and the mentor |
+| Never Give Up | big word **EVERYONE** over a sunset road with runners | raised arm close-up; exhausted on a cold street; pull-up bar with a record counter | A **number on screen** makes effort measurable |
 
-What the 695K short does that most others do not (from its frames):
-- one calm, short line per shot, lots of empty space;
-- one physical metaphor (chained blocks with labels: DEBT...);
-- cinematic depth (fog, clouds, rim light, close-ups of a hand and a chain) instead of flat icons;
-- a judgement as the hook ("THEY CALLED HIM WEAK.") and a question at the end.
+## The visual system
 
-The weaker ones are busier (many small characters, speech bubbles, split screen, several labels at once).
-One hit does not prove a formula: test it on several stories.
+- **Drawing:** semi-realistic 2D, dark ink lines, 2-3 tone cel shading.
+- **Signature:** characters have a warm-white sticker outline with a soft glow, so they pop off the background.
+- **Light:** one dominant source (sunset, spotlight, lamp), coloured rim light, dark vignette.
+- **Colour:** one mood per scene (orange struggle, navy night, cold grey low point).
+- **Framing:** vertical, subject centred, strong depth (road, canyon, spotlight leading the eye).
+- **Text:** condensed heavy capitals, built *into* the world (painted on ground, filling the sky).
+- **Atmosphere:** dust, rain, feathers, light cones.
+- **Brand:** same watermark, centred, low-middle, on every frame.
 
-Likes per view on the hit (0.6%) are lower than on VictoryPeak's videos, with only 7 comments.
-Aim for a sharper closing question to get replies.
+## Titles and thumbnails
 
-## What the engine takes from this (and what it does not)
+- 3 to 5 words, Title Case, no emoji, no hashtags in the visible title.
+- A title states tension or a rule ("One Round Left"), and usually does not name the hero.
+- The cover is a frame of the video. Frame 0 has to work as a thumbnail on its own.
+- One search result for "One Round Left" showed hashtags `#MikeTyson #Boxing #Motivation #NeverGiveUp #Animation #discipline #sports`.
 
-Taken: structure, pacing, hook rules, counters, the quit object, loop/echo thinking, safe text zones.
-Not taken: their drawings, their character design, their music, portraits of real people.
-The engine draws its own stickman, with your signature idea: **cracks that fill with gold. Never erased.**
+## How each finding is used in the engine
+
+| Finding | Engine feature |
+|---|---|
+| Painted hook | `hook_ground` template + `text.painted_hook` (perspective warp, weathered paint) |
+| Sticker outline | `assets.Sprite(outline=True)` |
+| Living characters | `rig.warp` (puppet deformation), 4-pose run cycle, breathing, limps |
+| Flashback to childhood / low point | `flashback`, `montage` |
+| Number on screen | captions such as "250 METERS", "65,000 PEOPLE" |
+| Mood per scene | `fx.grade` presets |
+| Watermark | `channel.json` → every frame |
