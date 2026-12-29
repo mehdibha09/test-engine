@@ -1,13 +1,18 @@
 __pycache__/
-.venv/
+*.pyc
 .env
-.env*.local
-
-# third-party music is not redistributed (copyright)
+.venv/
+models/
 music/*
 !music/README.md
-
-# local research on other creators' videos
+projects/*/.part*
+projects/*/audio.wav
+projects/*/voice/
+projects/*/stills.jpg
+.env*.local
 study_output/
 stills*.jpg
 *.wav
+*.beats.json
+analysis/
+refs/

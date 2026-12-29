@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "short.json",
+  "description": "Storyboard of one Short. Timing is in beats of the chosen music track, so cuts always land on the beat.",
+  "type": "object",
+  "required": ["version", "id", "title", "mode", "theme", "music", "scenes"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "title": { "type": "string", "maxLength": 100 },
+    "mode": { "enum": ["music", "narrated"], "description": "music = reference style, no voice. narrated = voiceover + word-synced captions." },
+    "theme": { "$ref": "#/$defs/theme" },
+    "ending": { "enum": ["loop", "fade", "hold"] },
+    "watermark": { "type": "string" },
+    "voice": {
+      "type": "object",
+      "properties": { "engine": { "enum": ["kokoro", "piper", "elevenlabs"] }, "voice": { "type": "string" }, "speed": { "type": "number", "minimum": 0.7, "maximum": 1.4 } }
+    },
+    "music": {
+      "type": "object",
+      "required": ["tempo"],
+      "properties": { "file": { "type": ["string", "null"] }, "tempo": { "type": "number", "minimum": 50, "maximum": 220 }, "start": { "type": "number", "minimum": 0, "description": "seconds into the track" } }
+    },
+    "scenes": { "type": "array", "minItems": 3, "maxItems": 40, "items": { "$ref": "#/$defs/scene" } }
+  },
+  "$defs": {
+    "theme": { "enum": ["dusk", "night", "ice", "crimson", "steel", "desert"] },
+    "scene": {
+      "type": "object",
+      "required": ["id", "template", "beats"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string" },
+        "template": { "enum": ["painted_hook", "hero", "closeup", "word_slam", "impact", "strobe", "counter", "sign", "tape_finish", "blackout"] },
+        "beats": { "type": "integer", "minimum": 1, "maximum": 32, "description": "scene length in beats" },
+        "transition": { "enum": ["cut", "flash", "black", "iris", "blink", "stripes"] },
+        "theme": { "$ref": "#/$defs/theme" },
+        "params": { "type": "object", "description": "template parameters; see engine/templates.py" },
+        "music": { "enum": ["full", "drop", "duck", "low", "mute"] },
+        "narration": { "type": "string", "maxLength": 240 },
+        "sounds": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["type"],
+            "additionalProperties": false,
+            "properties": {
+              "type": { "enum": ["impact", "boom", "whoosh", "riser", "tick", "heartbeat", "wind", "cheer", "shatter", "bell", "footsteps"] },
+              "at": { "type": "number", "minimum": 0, "description": "offset from scene start, in beats" },
+              "gain": { "type": "number", "minimum": 0, "maximum": 3 },
+              "length": { "type": "number", "minimum": 0.05, "maximum": 8 }
+            }
+          }
+        },
+        "claims": {
+          "type": "array",
+          "items": { "type": "object", "required": ["text", "source", "quote"], "properties": { "text": { "type": "string" }, "source": { "type": "string" }, "quote": { "type": "string" } } }
+        }
+      }
+    }
+  }
+}

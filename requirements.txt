@@ -1,8 +1,22 @@
-numpy
-scipy
-opencv-python-headless
-pillow
-librosa
+skia-python==144.1
+numpy==2.4.6
+scipy==1.17.1
+opencv-python==5.1.0.95
+pillow==13.0.0
+librosa==0.11.0
+soundfile==0.14.0
+pyloudnorm==0.2.0
+jsonschema==4.26.0
+requests==2.34.2
+kokoro-onnx==0.7.0
+onnxruntime==1.32.0
+faster-whisper==1.2.1
+gdown==7.0.1
+pytest==9.2.0
+# study only
+yt-dlp[default]==2026.12.12
+scenedetect==0.7.4
+# optional second voice engine (GPL-3.0; check each voice's own licence): piper-tts==1.9.3
+# legacy engine in shorts/
+rembg
 imageio-ffmpeg
-gdown
-yt-dlp[default]
