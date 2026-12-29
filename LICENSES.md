@@ -16,7 +16,7 @@
 | music in `projects/rudolph-leg-brace/video.mp4` | `FUNK UNIVERSO (Instrumental - Super Slowed).mp3`, same folder | **Unverified** |
 | music in `projects/tabei-buried-everest/video.mp4` | `X-COOL_Instrumental_-_Ultra_Slowed.mp3`, same folder | **Unverified** |
 | other Drive tracks (ELECTROSOULS, MONTAGEM ROYAL, Undress Rehearsal) | same folder | unverified, not used in samples |
-| reference videos | VictoryPeak (@VictoryPeakAnimate) | studied only; not stored or reused. `study/*.md` quotes their titles and descriptions |
+| reference videos | VictoryPeak (@VictoryPeakAnimate) | studied only; not stored or reused. `study/references/*.md` quotes their titles and descriptions |
 | legacy assets (`stories/`, `output/`, `assets/brand/`) | earlier commits of this repository | as documented in `docs/` |
 
 To make a sample free of third-party music: empty `music/`, delete the `music` block's `file` in `short.json`, then `python -m engine short --project <slug> --from mix`.

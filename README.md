@@ -2,12 +2,16 @@
 
 One command turns a topic into a 1080x1920, 60 fps illustrated Short in the style studied in `study/`: painted hook, sticker-outlined hero, beat-locked cuts, flashes, speed-line impact frames, word slams, counters, synthesized effects, -14 LUFS, QC report and upload sheet.
 
+Channel: **THEY GOT BACK UP** (`@TheyGotBackUps`). The identity is fixed; see [`docs/CHANNEL_STRATEGY.md`](docs/CHANNEL_STRATEGY.md).
+
+**Branch policy:** `main` is the only branch. All work lands on `main`; recovery points are kept as tags (`git tag -l`).
+
 ## Setup (clean machine)
 ```bash
 sudo apt-get install -y ffmpeg libegl1 libgl1 libfontconfig1 python3-venv
 git clone https://github.com/mehdibha09/test-engine && cd test-engine
 make setup models music      # music is the owner's Drive folder; optional
-cp .env.example .env         # optional keys only
+cp .env.example .env         # optional keys only; never commit .env
 make test
 ```
 
@@ -25,6 +29,23 @@ This runs research → script → storyboard → voice → mix → render → qc
 4. Review `qc.json`, `make stills P=<slug>` and watch the video.
 
 Re-run one stage: `make stage S=render P=<slug>`. Existing research, script and short.json are kept unless you pass `--force`.
+
+The full step-by-step process is in [`docs/PRODUCTION_GUIDE.md`](docs/PRODUCTION_GUIDE.md).
+
+## Repository layout
+| path | purpose |
+|---|---|
+| `engine/` | current Python/Skia engine (templates, drawing, audio, voice, render, QC, publish) |
+| `skills/` | reusable production skills, one `SKILL.md` per stage |
+| `study/` | reference study: `STYLE_BIBLE.md`, analyses, `references/` per-video measurements, study scripts |
+| `projects/` | one folder per Short (see [per-Short layout](docs/PRODUCTION_GUIDE.md#per-short-project-layout)) |
+| `assets/` | art, fonts and brand images used by the engine |
+| `schema/` | JSON schema for `short.json` |
+| `docs/` | Stage A reports, strategy, production guide, structure, changelog; `docs/legacy/` for the previous engine |
+| `tests/` | `make test` |
+| `shorts/`, `stories/`, `output/`, `samples/`, `brand/` | previous engine and its outputs, kept intact (guide: [`docs/legacy/LEGACY_README.md`](docs/legacy/LEGACY_README.md)) |
+
+Details for every directory: [`docs/REPOSITORY_STRUCTURE.md`](docs/REPOSITORY_STRUCTURE.md).
 
 ## Files per project
 | stage | file |
@@ -47,7 +68,10 @@ Re-run one stage: `make stage S=render P=<slug>`. Existing research, script and 
 
 The music in these files is **not licence-verified** (see `LICENSES.md`). Do not publish them as they are.
 
-## Read next
-`AGENTS.md` · `study/STYLE_BIBLE.md` · `docs/CHANNEL_STRATEGY.md` · `docs/REVIEW.md` · `TOOLS.md` · `LICENSES.md`
+## Stage A research (complete)
+[`docs/BASELINE.md`](docs/BASELINE.md) · [`docs/AUDIT.md`](docs/AUDIT.md) · [`docs/ARCHITECTURE_PROPOSAL.md`](docs/ARCHITECTURE_PROPOSAL.md) · [`docs/CHANNEL_STRATEGY.md`](docs/CHANNEL_STRATEGY.md) · [`docs/ROADMAP.md`](docs/ROADMAP.md) · [`study/FINDINGS.md`](study/FINDINGS.md) · proof-of-concept frames in `docs/samples/poc-*.png`.
 
-The previous engine (`shorts/`, `stories/`, `output/`) is untouched; its guide is `docs/LEGACY_README.md`.
+The architecture proposal is a **proposal only**; it has not been implemented.
+
+## Read next
+`AGENTS.md` · `study/STYLE_BIBLE.md` · `docs/PRODUCTION_GUIDE.md` · `docs/REPOSITORY_STRUCTURE.md` · `docs/REVIEW.md` · `TOOLS.md` · `LICENSES.md`

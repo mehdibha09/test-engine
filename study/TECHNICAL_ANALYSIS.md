@@ -3,7 +3,7 @@
 **Verification Transparency Note (2026-12-29):**
 - **Directly Verified in This Sandbox:** All 5 URLs via YouTube `oEmbed` (`title`, `author_name: VictoryPeak`, `author_url: @VictoryPeakAnimate`, 9:16 portrait embed geometry) and all 6 thumbnail tiers (`maxresdefault.jpg`, `sddefault.jpg`, `hqdefault.jpg`, `hq1.jpg`, `hq2.jpg`, `hq3.jpg`) via `i.ytimg.com` HTTP 200 downloads + visual inspection.
 - **Blocked in Cloud Sandbox:** Direct `yt-dlp` / `/watch` stream download returned `LOGIN_REQUIRED: Sign in to confirm you're not a bot` / `HTTP 429` from this datacenter IP without cookies.
-- **Inherited Repo Measurements (`study/*.meta.json`, `study/*.md` @ `b59eade`):** Technical stream, PySceneDetect, librosa BPM, and loudness measurements recorded in the prior baseline study when MP4s were downloaded locally. Marked `[repo-measured]` below.
+- **Inherited Repo Measurements (`study/references/*.meta.json`, `study/references/*.md`, originally `study/*` @ `b59eade`):** Technical stream, PySceneDetect, librosa BPM, and loudness measurements recorded in the prior baseline study when MP4s were downloaded locally. Marked `[repo-measured]` below.
 
 | Video ID | Title (Directly Verified) | Author (Directly Verified) | Duration [repo-measured] | Res / FPS [repo-measured] | Detected Changes [repo-measured] | Median Seg [repo-measured] | LUFS / dBTP [repo-measured] | BPM [repo-measured] |
 |---|---|---|---|---|---|---|---|---|

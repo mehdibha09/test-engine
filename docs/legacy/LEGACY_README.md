@@ -1,9 +1,11 @@
+> **Historical guide for the previous engine** (`shorts/`, `stories/`, `output/`). The current engine is described in `../../README.md`.
+
 # THEY GOT BACK UP - shorts engine
 
 Turn one `story.json` and nine illustrations into an animated, beat-synced 1080x1920 Short
 with a complete YouTube upload package.
 
-**Sample:** [`output/derek-redmond/derek-redmond.mp4`](output/derek-redmond/derek-redmond.mp4) - "He Didn't Finish Alone" (39 s)
+**Sample:** [`output/derek-redmond/derek-redmond.mp4`](../../output/derek-redmond/derek-redmond.mp4) - "He Didn't Finish Alone" (39 s)
 
 ## Quick start
 
@@ -40,12 +42,12 @@ docs/       STUDY.md · TEMPLATE.md · TOOLS.md · CHANNEL.md
 ```
 
 ## Docs
-- [Study of the reference Shorts](docs/STUDY.md)
-- [Story template and how to make the next one](docs/TEMPLATE.md)
-- [Tools needed and used](docs/TOOLS.md)
-- [YouTube channel package](docs/CHANNEL.md)
-- [Facebook package](docs/FACEBOOK.md)
-- [Calendar and launch checklist](docs/CALENDAR.md)
+- [Study of the reference Shorts](STUDY.md)
+- [Story template and how to make the next one](TEMPLATE.md)
+- [Tools needed and used](TOOLS.md)
+- [YouTube channel package](../CHANNEL.md)
+- [Facebook package](../FACEBOOK.md)
+- [Calendar and launch checklist](../CALENDAR.md)
 
 ## Limits
 - Movement is 2D cut-out animation (pose swaps and mesh warping), not hand-drawn frame by frame.

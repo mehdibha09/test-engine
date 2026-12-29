@@ -1,3 +1,5 @@
+> **Historical (previous engine).** Kept for reference; see `../../README.md` and `../PRODUCTION_GUIDE.md` for the current process.
+
 # The story template: how to make the next Short
 
 ## The 5-act skeleton (about 39 s)

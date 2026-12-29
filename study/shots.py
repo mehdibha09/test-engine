@@ -1,4 +1,4 @@
-"""Builds study/<video_id>.md: observed shot descriptions (from the extracted frames) plus measured audio per window.
+"""Builds study/references/<video_id>.md: observed shot descriptions (from the extracted frames) plus measured audio per window.
 Usage: python study/shots.py /path/to/analysis_dir   (the folder written by study/analyze.py and study/asr.py)"""
 import json
 import sys
@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
-AN = Path(sys.argv[1]); OUT = Path(__file__).parent
+AN = Path(sys.argv[1]); OUT = Path(__file__).parent / "references"
 
 V = {}
 V["Sktw77x2T0s"] = dict(shots=[

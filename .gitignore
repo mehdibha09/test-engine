@@ -16,3 +16,7 @@ stills*.jpg
 *.beats.json
 analysis/
 refs/
+
+# Local tooling
+.pytest_cache/
+.DS_Store

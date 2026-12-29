@@ -1,3 +1,5 @@
+> **Superseded.** Written before Stage A. Its channel section ("Not Done Yet") was replaced by `../CHANNEL_STRATEGY.md`. Kept as history.
+
 # Phase 1 checkpoint
 
 You asked for approval here, and also asked not to be stopped with questions. I went on with the recommended option each time. Everything below can be changed without redoing the study.
