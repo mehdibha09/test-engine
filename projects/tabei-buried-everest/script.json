@@ -1,0 +1,557 @@
+{
+ "title": "Buried, Then The Summit",
+ "subject": "Junko Tabei",
+ "theme": "ice",
+ "mode": "music",
+ "music": "X-COOL",
+ "ending": "loop",
+ "summary": "An avalanche buried her camp. Twelve days later she stood on top of Everest.",
+ "question": "What would you still climb after that?",
+ "title_alternatives": [
+  "12 Days After The Avalanche",
+  "Under The Snow"
+ ],
+ "hashtags": [
+  "#junkotabei",
+  "#everest",
+  "#mountaineering"
+ ],
+ "beats": [
+  {
+   "kind": "hook",
+   "narration": "",
+   "claims": [
+    {
+     "text": "Tabei and four of her fellow climbers were buried under the snow",
+     "source": "s1",
+     "quote": "Tabei and four of her fellow climbers were buried under the snow"
+    },
+    {
+     "text": "Tabei became the first woman to reach the summit of Everest",
+     "source": "s1",
+     "quote": "Tabei became the first woman to reach the summit of Everest"
+    }
+   ],
+   "scene": {
+    "template": "painted_hook",
+    "beats": 6,
+    "params": {
+     "bg": "bg_everest",
+     "text": [
+      "BURIED",
+      "THEN",
+      "*THE TOP?"
+     ],
+     "quad": [
+      [
+       0.32,
+       0.53
+      ],
+      [
+       0.68,
+       0.53
+      ],
+      [
+       0.85,
+       0.77
+      ],
+      [
+       0.15,
+       0.77
+      ]
+     ],
+     "actor": {
+      "art": "tabei_0",
+      "x": 0.5,
+      "y": 0.522,
+      "h": 0.17
+     }
+    },
+    "transition": "cut",
+    "music": "full",
+    "sounds": [
+     {
+      "type": "boom",
+      "at": 0
+     },
+     {
+      "type": "wind",
+      "at": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "setup",
+   "narration": "",
+   "claims": [
+    {
+     "text": "the team made the expedition in May 1975",
+     "source": "s1",
+     "quote": "the team made the expedition in May 1975"
+    }
+   ],
+   "scene": {
+    "template": "hero",
+    "beats": 7,
+    "params": {
+     "bg": "bg_everest",
+     "camera": "push",
+     "actor": {
+      "art": "tabei_0",
+      "y": 0.82,
+      "h": 0.42,
+      "anim": "approach"
+     },
+     "text": [
+      "EVEREST",
+      "*1975"
+     ],
+     "particles": "snow",
+     "punch": 1
+    },
+    "transition": "flash",
+    "music": "full",
+    "sounds": [
+     {
+      "type": "whoosh",
+      "at": 0
+     },
+     {
+      "type": "footsteps",
+      "at": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "setup",
+   "narration": "",
+   "claims": [
+    {
+     "text": "the team was camping at 6,300 metres",
+     "source": "s1",
+     "quote": "the team was camping at 6,300 metres"
+    }
+   ],
+   "scene": {
+    "template": "hero",
+    "beats": 7,
+    "params": {
+     "bg": "bg_camp_night",
+     "camera": "pan_up",
+     "actor": {
+      "art": "tabei_0",
+      "x": 0.46,
+      "y": 0.8,
+      "h": 0.34
+     },
+     "text": [
+      "CAMP AT",
+      "*6,300 M"
+     ],
+     "particles": "snow"
+    },
+    "transition": "black",
+    "music": "low",
+    "sounds": [
+     {
+      "type": "wind",
+      "at": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "climax",
+   "narration": "",
+   "claims": [
+    {
+     "text": "an avalanche struck their camp",
+     "source": "s1",
+     "quote": "an avalanche struck their camp"
+    }
+   ],
+   "scene": {
+    "template": "impact",
+    "beats": 4,
+    "params": {
+     "actor": {
+      "art": "tabei_2",
+      "y": 0.8,
+      "h": 0.34
+     },
+     "text": [
+      "THEN THE",
+      "*SNOW CAME"
+     ],
+     "colors": [
+      "#EAF4FF",
+      "#1D4E9A"
+     ]
+    },
+    "transition": "flash",
+    "music": "full",
+    "sounds": [
+     {
+      "type": "boom",
+      "at": 0
+     },
+     {
+      "type": "shatter",
+      "at": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "low",
+   "narration": "",
+   "claims": [
+    {
+     "text": "were buried under the snow",
+     "source": "s1",
+     "quote": "were buried under the snow"
+    }
+   ],
+   "scene": {
+    "template": "blackout",
+    "beats": 5,
+    "params": {
+     "text": [
+      "*BURIED"
+     ],
+     "text_y": 0.2,
+     "color": "#1D5FB8"
+    },
+    "transition": "cut",
+    "music": "mute",
+    "sounds": [
+     {
+      "type": "heartbeat",
+      "at": 0
+     },
+     {
+      "type": "heartbeat",
+      "at": 1.5
+     },
+     {
+      "type": "heartbeat",
+      "at": 3
+     }
+    ]
+   }
+  },
+  {
+   "kind": "low",
+   "narration": "",
+   "claims": [
+    {
+     "text": "Tabei and four of her fellow climbers were buried under the snow",
+     "source": "s1",
+     "quote": "Tabei and four of her fellow climbers were buried under the snow"
+    }
+   ],
+   "scene": {
+    "template": "hero",
+    "beats": 8,
+    "params": {
+     "bg": "bg_camp_night",
+     "camera": "push",
+     "actor": {
+      "art": "tabei_1",
+      "y": 0.79,
+      "h": 0.33,
+      "anim": "tremble"
+     },
+     "particles": "snow",
+     "grade": [
+      "#061030",
+      0.3
+     ],
+     "vignette": 0.8
+    },
+    "transition": "blink",
+    "music": "low",
+    "sounds": [
+     {
+      "type": "wind",
+      "at": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "decision",
+   "narration": "",
+   "claims": [],
+   "scene": {
+    "template": "closeup",
+    "beats": 6,
+    "params": {
+     "bg": "bg_camp_night",
+     "actor": {
+      "art": "tabei_2"
+     },
+     "focus": [
+      0.58,
+      0.3
+     ],
+     "zoom": 2.4,
+     "shake": true
+    },
+    "transition": "black",
+    "music": "duck",
+    "sounds": [
+     {
+      "type": "heartbeat",
+      "at": 0
+     },
+     {
+      "type": "riser",
+      "at": 6
+     }
+    ]
+   }
+  },
+  {
+   "kind": "slam",
+   "narration": "",
+   "claims": [],
+   "scene": {
+    "template": "word_slam",
+    "beats": 6,
+    "params": {
+     "words": [
+      "NOT",
+      "DONE",
+      "YET"
+     ],
+     "beats_per_word": 2,
+     "actor": {
+      "art": "tabei_2",
+      "y": 0.84,
+      "h": 0.34
+     }
+    },
+    "transition": "flash",
+    "music": "full",
+    "sounds": [
+     {
+      "type": "impact",
+      "at": 0
+     },
+     {
+      "type": "impact",
+      "at": 2
+     },
+     {
+      "type": "impact",
+      "at": 4
+     }
+    ]
+   }
+  },
+  {
+   "kind": "montage",
+   "narration": "",
+   "claims": [],
+   "scene": {
+    "template": "strobe",
+    "beats": 6,
+    "params": {
+     "actors": [
+      {
+       "art": "tabei_0",
+       "y": 0.82,
+       "h": 0.46
+      },
+      {
+       "art": "tabei_2",
+       "y": 0.8,
+       "h": 0.34
+      }
+     ],
+     "actor": {
+      "art": "tabei_0"
+     },
+     "colors": [
+      [
+       "#0B2A5C",
+       "#2E6FD9"
+      ],
+      [
+       "#DCEBFA",
+       "#FFFFFF"
+      ],
+      [
+       "#FF6B3D",
+       "#FFB36B"
+      ],
+      [
+       "#10163A",
+       "#4858AB"
+      ]
+     ],
+     "text": [
+      "*STEP",
+      "BY STEP"
+     ],
+     "reveal_beats": 0
+    },
+    "transition": "flash",
+    "music": "full",
+    "sounds": [
+     {
+      "type": "footsteps",
+      "at": 0
+     },
+     {
+      "type": "riser",
+      "at": 6
+     }
+    ]
+   }
+  },
+  {
+   "kind": "number",
+   "narration": "",
+   "claims": [
+    {
+     "text": "Twelve days after the avalanche, on 16 May 1975",
+     "source": "s1",
+     "quote": "Twelve days after the avalanche, on 16 May 1975"
+    }
+   ],
+   "scene": {
+    "template": "counter",
+    "beats": 8,
+    "params": {
+     "bg": "bg_everest",
+     "label": "DAYS LATER",
+     "from": 0,
+     "to": 12,
+     "count_portion": 0.75,
+     "actor": {
+      "art": "tabei_0",
+      "y": 0.79,
+      "h": 0.33,
+      "anim": "limp"
+     }
+    },
+    "transition": "stripes",
+    "music": "full",
+    "sounds": [
+     {
+      "type": "tick",
+      "at": 1
+     },
+     {
+      "type": "tick",
+      "at": 2
+     },
+     {
+      "type": "tick",
+      "at": 3
+     },
+     {
+      "type": "tick",
+      "at": 4
+     },
+     {
+      "type": "tick",
+      "at": 5
+     },
+     {
+      "type": "tick",
+      "at": 6
+     }
+    ]
+   }
+  },
+  {
+   "kind": "climax",
+   "narration": "",
+   "claims": [
+    {
+     "text": "Tabei became the first woman to reach the summit of Everest",
+     "source": "s1",
+     "quote": "Tabei became the first woman to reach the summit of Everest"
+    }
+   ],
+   "scene": {
+    "template": "hero",
+    "beats": 8,
+    "params": {
+     "bg": "bg_everest",
+     "camera": "crash",
+     "strength": 0.45,
+     "actor": {
+      "art": "tabei_3",
+      "y": 0.78,
+      "h": 0.46,
+      "anim": "jump"
+     },
+     "text": [
+      "THE FIRST",
+      "*WOMAN"
+     ],
+     "rays": true,
+     "particles": "snow",
+     "punch": 1
+    },
+    "transition": "flash",
+    "music": "drop",
+    "sounds": [
+     {
+      "type": "boom",
+      "at": 0
+     },
+     {
+      "type": "cheer",
+      "at": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "payoff",
+   "narration": "",
+   "claims": [],
+   "scene": {
+    "template": "hero",
+    "beats": 9,
+    "params": {
+     "bg": "bg_everest",
+     "camera": "pull",
+     "actor": {
+      "art": "tabei_3",
+      "y": 0.79,
+      "h": 0.4
+     },
+     "text": [
+      "ONE MORE",
+      "*STEP"
+     ],
+     "particles": "snow",
+     "flare": [
+      0.8,
+      0.1
+     ]
+    },
+    "transition": "flash",
+    "music": "full",
+    "sounds": [
+     {
+      "type": "cheer",
+      "at": 0
+     },
+     {
+      "type": "wind",
+      "at": 0
+     }
+    ]
+   }
+  }
+ ]
+}

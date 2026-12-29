@@ -1,0 +1,262 @@
+{
+ "spb": 0.5394810192594723,
+ "duration": 43.1317,
+ "scenes": [
+  {
+   "id": "01_hook",
+   "start": 0.0,
+   "end": 3.3559,
+   "beats": 6,
+   "spb": 0.55932,
+   "music": "full",
+   "sounds": [
+    {
+     "type": "boom",
+     "at": 0
+    },
+    {
+     "type": "wind",
+     "at": 0
+    }
+   ],
+   "voice": null,
+   "words": []
+  },
+  {
+   "id": "02_setup",
+   "start": 3.3559,
+   "end": 7.0711,
+   "beats": 7,
+   "spb": 0.53074,
+   "music": "full",
+   "sounds": [
+    {
+     "type": "whoosh",
+     "at": 0
+    },
+    {
+     "type": "footsteps",
+     "at": 0
+    }
+   ],
+   "voice": null,
+   "words": []
+  },
+  {
+   "id": "03_setup",
+   "start": 7.0711,
+   "end": 10.8095,
+   "beats": 7,
+   "spb": 0.53406,
+   "music": "low",
+   "sounds": [
+    {
+     "type": "wind",
+     "at": 0
+    }
+   ],
+   "voice": null,
+   "words": []
+  },
+  {
+   "id": "04_climax",
+   "start": 10.8095,
+   "end": 12.9457,
+   "beats": 4,
+   "spb": 0.53405,
+   "music": "full",
+   "sounds": [
+    {
+     "type": "boom",
+     "at": 0
+    },
+    {
+     "type": "shatter",
+     "at": 0
+    }
+   ],
+   "voice": null,
+   "words": []
+  },
+  {
+   "id": "05_low",
+   "start": 12.9457,
+   "end": 15.616,
+   "beats": 5,
+   "spb": 0.53406,
+   "music": "mute",
+   "sounds": [
+    {
+     "type": "heartbeat",
+     "at": 0
+    },
+    {
+     "type": "heartbeat",
+     "at": 1.5
+    },
+    {
+     "type": "heartbeat",
+     "at": 3
+    }
+   ],
+   "voice": null,
+   "words": []
+  },
+  {
+   "id": "06_low",
+   "start": 15.616,
+   "end": 19.8653,
+   "beats": 8,
+   "spb": 0.53116,
+   "music": "low",
+   "sounds": [
+    {
+     "type": "wind",
+     "at": 0
+    }
+   ],
+   "voice": null,
+   "words": []
+  },
+  {
+   "id": "07_decision",
+   "start": 19.8653,
+   "end": 23.0696,
+   "beats": 6,
+   "spb": 0.53405,
+   "music": "duck",
+   "sounds": [
+    {
+     "type": "heartbeat",
+     "at": 0
+    },
+    {
+     "type": "riser",
+     "at": 6
+    }
+   ],
+   "voice": null,
+   "words": []
+  },
+  {
+   "id": "08_slam",
+   "start": 23.0696,
+   "end": 26.274,
+   "beats": 6,
+   "spb": 0.53407,
+   "music": "full",
+   "sounds": [
+    {
+     "type": "impact",
+     "at": 0
+    },
+    {
+     "type": "impact",
+     "at": 2
+    },
+    {
+     "type": "impact",
+     "at": 4
+    }
+   ],
+   "voice": null,
+   "words": []
+  },
+  {
+   "id": "09_montage",
+   "start": 26.274,
+   "end": 29.5016,
+   "beats": 6,
+   "spb": 0.53793,
+   "music": "full",
+   "sounds": [
+    {
+     "type": "footsteps",
+     "at": 0
+    },
+    {
+     "type": "riser",
+     "at": 6
+    }
+   ],
+   "voice": null,
+   "words": []
+  },
+  {
+   "id": "10_number",
+   "start": 29.5016,
+   "end": 34.0759,
+   "beats": 8,
+   "spb": 0.57179,
+   "music": "full",
+   "sounds": [
+    {
+     "type": "tick",
+     "at": 1
+    },
+    {
+     "type": "tick",
+     "at": 2
+    },
+    {
+     "type": "tick",
+     "at": 3
+    },
+    {
+     "type": "tick",
+     "at": 4
+    },
+    {
+     "type": "tick",
+     "at": 5
+    },
+    {
+     "type": "tick",
+     "at": 6
+    }
+   ],
+   "voice": null,
+   "words": []
+  },
+  {
+   "id": "11_climax",
+   "start": 34.0759,
+   "end": 38.5109,
+   "beats": 8,
+   "spb": 0.55438,
+   "music": "drop",
+   "sounds": [
+    {
+     "type": "boom",
+     "at": 0
+    },
+    {
+     "type": "cheer",
+     "at": 0
+    }
+   ],
+   "voice": null,
+   "words": []
+  },
+  {
+   "id": "12_payoff",
+   "start": 38.5109,
+   "end": 43.1317,
+   "beats": 9,
+   "spb": 0.51342,
+   "music": "full",
+   "sounds": [
+    {
+     "type": "cheer",
+     "at": 0
+    },
+    {
+     "type": "wind",
+     "at": 0
+    }
+   ],
+   "voice": null,
+   "words": []
+  }
+ ]
+}

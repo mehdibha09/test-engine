@@ -1,0 +1,648 @@
+{
+ "version": 1,
+ "id": "akhwari-last-place",
+ "title": "Last Place, Still Running",
+ "mode": "music",
+ "theme": "dusk",
+ "ending": "loop",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 1.05
+ },
+ "music": {
+  "file": "MONTAGEM_GLORIA_Slowed.mp3",
+  "tempo": 97.974,
+  "start": 0.162
+ },
+ "scenes": [
+  {
+   "id": "01_hook",
+   "template": "painted_hook",
+   "beats": 6,
+   "transition": "cut",
+   "params": {
+    "text": [
+     "WHY",
+     "DIDN'T HE",
+     "*STOP?"
+    ],
+    "actor": {
+     "figure": "run",
+     "shirt": "#E9E5DA",
+     "x": 0.5,
+     "y": 0.485,
+     "h": 0.17,
+     "anim": "run",
+     "art": "akhwari_0"
+    },
+    "bg": "bg_stadium_road"
+   },
+   "sounds": [
+    {
+     "type": "boom",
+     "at": 0
+    }
+   ],
+   "narration": "",
+   "claims": [
+    {
+     "text": "completing the men's marathon in last place despite serious injury",
+     "source": "s1",
+     "quote": "completing the men's marathon in last place despite serious injury"
+    }
+   ],
+   "music": "full"
+  },
+  {
+   "id": "02_setup",
+   "template": "hero",
+   "beats": 6,
+   "transition": "flash",
+   "params": {
+    "bg": "bg_stadium_road",
+    "camera": "push",
+    "actor": {
+     "figure": "stand",
+     "shirt": "#E9E5DA",
+     "h": 0.52,
+     "art": "akhwari_0",
+     "y": 0.83,
+     "anim": "approach"
+    },
+    "text": [
+     "MEXICO CITY",
+     "*1968"
+    ],
+    "particles": "dust",
+    "punch": 1,
+    "flare": [
+     0.2,
+     0.43
+    ]
+   },
+   "sounds": [
+    {
+     "type": "whoosh",
+     "at": 0
+    },
+    {
+     "type": "footsteps",
+     "at": 0
+    }
+   ],
+   "narration": "",
+   "claims": [
+    {
+     "text": "1968 Summer Olympics in Mexico City",
+     "source": "s1",
+     "quote": "1968 Summer Olympics in Mexico City"
+    }
+   ],
+   "music": "full"
+  },
+  {
+   "id": "03_setup",
+   "template": "hero",
+   "beats": 6,
+   "transition": "flash",
+   "params": {
+    "bg": "bg_stadium_road",
+    "camera": "drift",
+    "actor": {
+     "figure": "stand",
+     "shirt": "#E9E5DA",
+     "h": 0.46
+    },
+    "text": [
+     "75 RUNNERS",
+     "*STARTED"
+    ],
+    "actors": [
+     {
+      "art": "akhwari_0",
+      "x": 0.54,
+      "y": 0.83,
+      "h": 0.5,
+      "anim": "run"
+     }
+    ],
+    "particles": "dust",
+    "punch": 1
+   },
+   "sounds": [
+    {
+     "type": "impact",
+     "at": 0
+    }
+   ],
+   "narration": "",
+   "claims": [
+    {
+     "text": "(75 had started)",
+     "source": "s1",
+     "quote": "(75 had started)"
+    }
+   ],
+   "music": "full"
+  },
+  {
+   "id": "04_struggle",
+   "template": "closeup",
+   "beats": 5,
+   "transition": "cut",
+   "params": {
+    "bg": "bg_stadium_road",
+    "camera": "drift",
+    "actor": {
+     "figure": "run",
+     "shirt": "#E9E5DA",
+     "h": 0.5,
+     "anim": "run",
+     "art": "akhwari_3"
+    },
+    "text": [
+     "THIN",
+     "*AIR"
+    ],
+    "particles": "dust",
+    "punch": 1,
+    "focus": [
+     0.55,
+     0.36
+    ],
+    "zoom": 2.1,
+    "text_y": 0.56,
+    "text_size": 160,
+    "shake": true,
+    "grade": [
+     "#FF7A1A",
+     0.12
+    ]
+   },
+   "sounds": [
+    {
+     "type": "heartbeat",
+     "at": 0
+    },
+    {
+     "type": "heartbeat",
+     "at": 2
+    }
+   ],
+   "narration": "",
+   "claims": [
+    {
+     "text": "Akhwari cramped up due to the high altitude of the city",
+     "source": "s1",
+     "quote": "Akhwari cramped up due to the high altitude of the city"
+    }
+   ],
+   "music": "full"
+  },
+  {
+   "id": "05_climax",
+   "template": "impact",
+   "beats": 4,
+   "transition": "flash",
+   "params": {
+    "actor": {
+     "figure": "arms_up",
+     "shirt": "#E9E5DA",
+     "h": 0.34,
+     "y": 0.76,
+     "art": "akhwari_2",
+     "rot": -17
+    },
+    "text": [
+     "THEN HE",
+     "*FELL"
+    ],
+    "text_y": 0.1
+   },
+   "sounds": [
+    {
+     "type": "boom",
+     "at": 0
+    },
+    {
+     "type": "shatter",
+     "at": 0
+    }
+   ],
+   "narration": "",
+   "claims": [
+    {
+     "text": "He fell, badly wounding his shoulder and dislocating his knee",
+     "source": "s1",
+     "quote": "He fell, badly wounding his shoulder and dislocating his knee"
+    }
+   ],
+   "music": "full"
+  },
+  {
+   "id": "06_low",
+   "template": "hero",
+   "beats": 7,
+   "transition": "blink",
+   "params": {
+    "bg": "bg_stadium_road",
+    "camera": "pull",
+    "actor": {
+     "figure": "fallen",
+     "shirt": "#E9E5DA",
+     "h": 0.3,
+     "y": 0.76,
+     "art": "akhwari_2",
+     "anim": "tremble"
+    },
+    "text": [
+     "KNEE",
+     "*DISLOCATED"
+    ],
+    "particles": "dust",
+    "grade": [
+     "#1A0A30",
+     0.35
+    ],
+    "vignette": 0.8
+   },
+   "sounds": [
+    {
+     "type": "wind",
+     "at": 0
+    },
+    {
+     "type": "heartbeat",
+     "at": 3
+    }
+   ],
+   "narration": "",
+   "claims": [
+    {
+     "text": "badly wounding his shoulder and dislocating his knee",
+     "source": "s1",
+     "quote": "badly wounding his shoulder and dislocating his knee"
+    }
+   ],
+   "music": "low"
+  },
+  {
+   "id": "07_temptation",
+   "template": "sign",
+   "beats": 6,
+   "transition": "cut",
+   "params": {
+    "object": "stopwatch",
+    "sign": [
+     "STOP",
+     "*HERE?"
+    ],
+    "bg": "bg_stadium_road"
+   },
+   "sounds": [
+    {
+     "type": "bell",
+     "at": 0
+    },
+    {
+     "type": "tick",
+     "at": 2
+    },
+    {
+     "type": "tick",
+     "at": 3
+    },
+    {
+     "type": "tick",
+     "at": 4
+    }
+   ],
+   "narration": "",
+   "claims": [],
+   "music": "duck"
+  },
+  {
+   "id": "08_decision",
+   "template": "closeup",
+   "beats": 5,
+   "transition": "black",
+   "params": {
+    "bg": "bg_stadium_road",
+    "actor": {
+     "figure": "run",
+     "shirt": "#E9E5DA",
+     "art": "akhwari_1"
+    },
+    "focus": [
+     0.46,
+     0.62
+    ],
+    "zoom": 2.3,
+    "text": [],
+    "shake": true,
+    "grade": [
+     "#FF5A1A",
+     0.1
+    ]
+   },
+   "sounds": [
+    {
+     "type": "heartbeat",
+     "at": 0
+    },
+    {
+     "type": "riser",
+     "at": 5
+    }
+   ],
+   "narration": "",
+   "claims": [
+    {
+     "text": "but continued running",
+     "source": "s1",
+     "quote": "but continued running"
+    }
+   ],
+   "music": "low"
+  },
+  {
+   "id": "09_slam",
+   "template": "word_slam",
+   "beats": 6,
+   "transition": "flash",
+   "params": {
+    "words": [
+     "GET",
+     "BACK",
+     "UP"
+    ],
+    "actor": {
+     "figure": "run",
+     "shirt": "#E9E5DA",
+     "h": 0.5,
+     "y": 0.86,
+     "art": "akhwari_1",
+     "anim": "limp"
+    },
+    "beats_per_word": 2
+   },
+   "sounds": [
+    {
+     "type": "impact",
+     "at": 0
+    },
+    {
+     "type": "impact",
+     "at": 2
+    },
+    {
+     "type": "impact",
+     "at": 4
+    }
+   ],
+   "narration": "",
+   "claims": [
+    {
+     "text": "but continued running",
+     "source": "s1",
+     "quote": "but continued running"
+    }
+   ],
+   "music": "full"
+  },
+  {
+   "id": "10_montage",
+   "template": "strobe",
+   "beats": 6,
+   "transition": "flash",
+   "params": {
+    "actor": {
+     "figure": "run",
+     "shirt": "#E9E5DA",
+     "h": 0.5,
+     "art": "akhwari_1"
+    },
+    "actors": [
+     {
+      "art": "akhwari_1",
+      "y": 0.84,
+      "h": 0.56
+     },
+     {
+      "art": "akhwari_0",
+      "y": 0.84,
+      "h": 0.6
+     }
+    ],
+    "text": [
+     "*KEEP",
+     "MOVING"
+    ],
+    "reveal_beats": 0
+   },
+   "sounds": [
+    {
+     "type": "whoosh",
+     "at": 0
+    },
+    {
+     "type": "riser",
+     "at": 6
+    }
+   ],
+   "narration": "",
+   "claims": [],
+   "music": "full"
+  },
+  {
+   "id": "11_number",
+   "template": "counter",
+   "beats": 8,
+   "transition": "stripes",
+   "params": {
+    "label": "HIS TIME",
+    "to": 12327,
+    "actor": {
+     "figure": "run",
+     "shirt": "#E9E5DA",
+     "h": 0.33,
+     "y": 0.79,
+     "anim": "limp",
+     "art": "akhwari_1",
+     "x": 0.5
+    },
+    "bg": "bg_stadium_night",
+    "from": 8426,
+    "format": "time",
+    "count_portion": 0.75
+   },
+   "sounds": [
+    {
+     "type": "tick",
+     "at": 1
+    },
+    {
+     "type": "tick",
+     "at": 2
+    },
+    {
+     "type": "tick",
+     "at": 3
+    },
+    {
+     "type": "tick",
+     "at": 4
+    },
+    {
+     "type": "tick",
+     "at": 5
+    }
+   ],
+   "narration": "",
+   "claims": [
+    {
+     "text": "The winner of the marathon, Mamo Wolde of Ethiopia, finished in 2:20:26",
+     "source": "s1",
+     "quote": "The winner of the marathon, Mamo Wolde of Ethiopia, finished in 2:20:26"
+    },
+    {
+     "text": "Akhwari finished in 3:25:27",
+     "source": "s1",
+     "quote": "Akhwari finished in 3:25:27"
+    }
+   ],
+   "music": "full"
+  },
+  {
+   "id": "12_setup",
+   "template": "hero",
+   "beats": 6,
+   "transition": "black",
+   "params": {
+    "bg": "bg_stadium_night",
+    "camera": "pan_up",
+    "actor": {
+     "figure": "stand",
+     "shirt": "#E9E5DA",
+     "h": 0.38,
+     "art": "akhwari_1",
+     "y": 0.82,
+     "anim": "limp"
+    },
+    "text": [
+     "THE SUN",
+     "*HAD SET"
+    ],
+    "particles": "bokeh"
+   },
+   "sounds": [
+    {
+     "type": "footsteps",
+     "at": 0
+    }
+   ],
+   "narration": "",
+   "claims": [
+    {
+     "text": "there were only a few thousand people left in the stadium, and the sun had set",
+     "source": "s1",
+     "quote": "there were only a few thousand people left in the stadium, and the sun had set"
+    }
+   ],
+   "music": "full"
+  },
+  {
+   "id": "13_climax",
+   "template": "tape_finish",
+   "beats": 9,
+   "transition": "flash",
+   "params": {
+    "actor": {
+     "figure": "arms_up",
+     "shirt": "#E9E5DA",
+     "h": 0.55,
+     "y": 0.82,
+     "art": "akhwari_0"
+    },
+    "text": [
+     "HE",
+     "*FINISHED"
+    ],
+    "bg": "bg_stadium_night",
+    "tape": "LAST PLACE",
+    "break_at": 0.45,
+    "reveal_beats": 6
+   },
+   "sounds": [
+    {
+     "type": "cheer",
+     "at": 4
+    },
+    {
+     "type": "impact",
+     "at": 4
+    }
+   ],
+   "narration": "",
+   "claims": [
+    {
+     "text": "eventually finished last among the 57 competitors who completed the race",
+     "source": "s1",
+     "quote": "eventually finished last among the 57 competitors who completed the race"
+    },
+    {
+     "text": "As he finally crossed the finish line a cheer came from the small crowd",
+     "source": "s1",
+     "quote": "As he finally crossed the finish line a cheer came from the small crowd"
+    }
+   ],
+   "music": "drop"
+  },
+  {
+   "id": "14_payoff",
+   "template": "hero",
+   "beats": 9,
+   "transition": "flash",
+   "params": {
+    "bg": "bg_stadium_night",
+    "camera": "push",
+    "actor": {
+     "figure": "arms_up",
+     "shirt": "#E9E5DA",
+     "h": 0.54,
+     "anim": "rise",
+     "art": "akhwari_3",
+     "y": 1.03
+    },
+    "text": [
+     "\"SENT ME",
+     "5,000 MILES",
+     "*TO FINISH\""
+    ],
+    "particles": "confetti",
+    "rays": true,
+    "text_y": 0.12
+   },
+   "sounds": [
+    {
+     "type": "cheer",
+     "at": 0
+    },
+    {
+     "type": "boom",
+     "at": 0
+    }
+   ],
+   "narration": "",
+   "claims": [
+    {
+     "text": "they sent me 5,000 miles to finish the race",
+     "source": "s1",
+     "quote": "they sent me 5,000 miles to finish the race"
+    }
+   ],
+   "music": "full"
+  }
+ ]
+}

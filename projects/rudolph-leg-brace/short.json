@@ -1,0 +1,462 @@
+{
+ "version": 1,
+ "id": "rudolph-leg-brace",
+ "title": "She Wore A Brace",
+ "mode": "narrated",
+ "theme": "dusk",
+ "ending": "loop",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 1.08
+ },
+ "music": {
+  "file": "FUNK UNIVERSO (Instrumental - Super Slowed).mp3",
+  "tempo": 95.747,
+  "start": 25.188
+ },
+ "scenes": [
+  {
+   "id": "01_hook",
+   "template": "painted_hook",
+   "beats": 4,
+   "transition": "cut",
+   "params": {
+    "text": [
+     "CAN SHE",
+     "EVEN",
+     "*WALK?"
+    ],
+    "actor": {
+     "figure": "run",
+     "shirt": "#F4C02A",
+     "x": 0.5,
+     "y": 0.465,
+     "h": 0.22,
+     "anim": "run",
+     "art": "rudolph_0"
+    },
+    "bg": "bg_bedroom",
+    "quad": [
+     [
+      0.27,
+      0.47
+     ],
+     [
+      0.73,
+      0.47
+     ],
+     [
+      0.86,
+      0.635
+     ],
+     [
+      0.14,
+      0.635
+     ]
+    ]
+   },
+   "sounds": [
+    {
+     "type": "boom",
+     "at": 0
+    }
+   ],
+   "narration": "This girl needed a brace just to walk.",
+   "claims": [
+    {
+     "text": "wore a leg brace until she was 12 years old",
+     "source": "s1",
+     "quote": "wore a leg brace until she was 12 years old"
+    }
+   ],
+   "music": "duck"
+  },
+  {
+   "id": "02_setup",
+   "template": "closeup",
+   "beats": 4,
+   "transition": "blink",
+   "params": {
+    "bg": "bg_bedroom",
+    "camera": "push",
+    "actor": {
+     "figure": "stand",
+     "shirt": "#F4C02A",
+     "h": 0.46,
+     "art": "rudolph_0"
+    },
+    "text": [
+     "*AGE 5"
+    ],
+    "focus": [
+     0.72,
+     0.76
+    ],
+    "zoom": 2.2
+   },
+   "sounds": [
+    {
+     "type": "heartbeat",
+     "at": 0
+    }
+   ],
+   "narration": "At five, polio weakened her left leg.",
+   "claims": [
+    {
+     "text": "she contracted infantile paralysis (caused by the poliovirus) at age five",
+     "source": "s1",
+     "quote": "she contracted infantile paralysis (caused by the poliovirus) at age five"
+    },
+    {
+     "text": "lost strength in her left leg and foot",
+     "source": "s1",
+     "quote": "lost strength in her left leg and foot"
+    }
+   ],
+   "music": "low"
+  },
+  {
+   "id": "03_low",
+   "template": "hero",
+   "beats": 4,
+   "transition": "cut",
+   "params": {
+    "bg": "bg_bedroom",
+    "camera": "push",
+    "actor": {
+     "figure": "fallen",
+     "shirt": "#F4C02A",
+     "h": 0.44,
+     "y": 0.75,
+     "art": "rudolph_0"
+    },
+    "text": [
+     "TILL SHE WAS",
+     "*TWELVE"
+    ],
+    "particles": "dust",
+    "grade": [
+     "#1A0A40",
+     0.22
+    ]
+   },
+   "sounds": [
+    {
+     "type": "wind",
+     "at": 0
+    }
+   ],
+   "narration": "She wore that brace until she was twelve.",
+   "claims": [
+    {
+     "text": "wore a leg brace until she was 12 years old",
+     "source": "s1",
+     "quote": "wore a leg brace until she was 12 years old"
+    }
+   ],
+   "music": "low"
+  },
+  {
+   "id": "04_slam",
+   "template": "word_slam",
+   "beats": 3,
+   "transition": "flash",
+   "params": {
+    "words": [
+     "THEN",
+     "SHE",
+     "RAN"
+    ],
+    "actor": {
+     "figure": "run",
+     "shirt": "#F4C02A",
+     "h": 0.36,
+     "y": 0.84,
+     "art": "rudolph_2"
+    }
+   },
+   "sounds": [
+    {
+     "type": "impact",
+     "at": 0
+    },
+    {
+     "type": "impact",
+     "at": 1
+    },
+    {
+     "type": "impact",
+     "at": 2
+    }
+   ],
+   "narration": "Then it came off. And she ran.",
+   "claims": [
+    {
+     "text": "learned to walk without a leg brace or orthopedic shoe for support",
+     "source": "s1",
+     "quote": "learned to walk without a leg brace or orthopedic shoe for support"
+    }
+   ],
+   "music": "duck"
+  },
+  {
+   "id": "05_struggle",
+   "template": "strobe",
+   "beats": 5,
+   "transition": "flash",
+   "params": {
+    "bg": "code:road",
+    "camera": "drift",
+    "actor": {
+     "figure": "run",
+     "shirt": "#F4C02A",
+     "h": 0.42,
+     "anim": "run",
+     "art": "rudolph_1",
+     "y": 0.74
+    },
+    "text": [
+     "9 EVENTS",
+     "*9 WINS"
+    ],
+    "particles": "dust",
+    "punch": 1,
+    "reveal_beats": 1,
+    "rate": 0.5
+   },
+   "sounds": [
+    {
+     "type": "whoosh",
+     "at": 0
+    },
+    {
+     "type": "footsteps",
+     "at": 0
+    }
+   ],
+   "narration": "At one big meet, she won all nine events.",
+   "claims": [
+    {
+     "text": "Rudolph won all nine events she entered at an Amateur Athletic Union track meet in Philadelphia",
+     "source": "s1",
+     "quote": "Rudolph won all nine events she entered at an Amateur Athletic Union track meet in Philadelphia"
+    }
+   ],
+   "music": "full"
+  },
+  {
+   "id": "06_setup",
+   "template": "hero",
+   "beats": 5,
+   "transition": "stripes",
+   "params": {
+    "bg": "bg_stadium_night",
+    "camera": "push",
+    "actor": {
+     "figure": "stand",
+     "shirt": "#F4C02A",
+     "h": 0.34,
+     "art": "rudolph_2",
+     "y": 0.76
+    },
+    "text": [
+     "ROME",
+     "*1960"
+    ],
+    "particles": "bokeh",
+    "flare": [
+     0.18,
+     0.2
+    ],
+    "punch": 1
+   },
+   "sounds": [
+    {
+     "type": "whoosh",
+     "at": 0
+    },
+    {
+     "type": "riser",
+     "at": 5
+    }
+   ],
+   "narration": "Then came the Olympic Games in Rome.",
+   "claims": [
+    {
+     "text": "At the 1960 Summer Olympics in Rome, Italy",
+     "source": "s1",
+     "quote": "At the 1960 Summer Olympics in Rome, Italy"
+    }
+   ],
+   "music": "full"
+  },
+  {
+   "id": "07_climax",
+   "template": "hero",
+   "beats": 5,
+   "transition": "flash",
+   "params": {
+    "actor": {
+     "figure": "arms_up",
+     "shirt": "#F4C02A",
+     "h": 0.58,
+     "y": 0.84
+    },
+    "text": [
+     "100 · 200",
+     "*RELAY"
+    ],
+    "bg": "bg_stadium_night",
+    "camera": "shake",
+    "actors": [
+     {
+      "art": "rudolph_1",
+      "x": 0.52,
+      "y": 0.76,
+      "h": 0.4,
+      "anim": "dash"
+     }
+    ],
+    "particles": "dust",
+    "punch": 1
+   },
+   "sounds": [
+    {
+     "type": "boom",
+     "at": 0
+    },
+    {
+     "type": "cheer",
+     "at": 0
+    }
+   ],
+   "narration": "The hundred. The two hundred. The relay.",
+   "claims": [
+    {
+     "text": "100- and 200-meter individual events and the 4 × 100-meter relay",
+     "source": "s1",
+     "quote": "100- and 200-meter individual events and the 4 × 100-meter relay"
+    }
+   ],
+   "music": "drop"
+  },
+  {
+   "id": "08_number",
+   "template": "counter",
+   "beats": 4,
+   "transition": "flash",
+   "params": {
+    "label": "GOLD MEDALS",
+    "to": 3,
+    "actor": {
+     "figure": "run",
+     "shirt": "#F4C02A",
+     "h": 0.28,
+     "y": 0.66,
+     "anim": "rise",
+     "art": "rudolph_3"
+    },
+    "bg": "bg_stadium_night",
+    "from": 0,
+    "count_portion": 0.6
+   },
+   "sounds": [
+    {
+     "type": "impact",
+     "at": 1
+    },
+    {
+     "type": "impact",
+     "at": 2
+    },
+    {
+     "type": "impact",
+     "at": 3
+    }
+   ],
+   "narration": "Three races. Three gold medals.",
+   "claims": [
+    {
+     "text": "won a gold medal in each of these events",
+     "source": "s1",
+     "quote": "won a gold medal in each of these events"
+    }
+   ],
+   "music": "full"
+  },
+  {
+   "id": "09_payoff",
+   "template": "hero",
+   "beats": 7,
+   "transition": "flash",
+   "params": {
+    "bg": "bg_stadium_night",
+    "camera": "pull",
+    "actor": {
+     "figure": "arms_up",
+     "shirt": "#F4C02A",
+     "h": 0.5,
+     "anim": "rise",
+     "art": "rudolph_3",
+     "y": 0.77
+    },
+    "text": [
+     "THE FIRST",
+     "*AMERICAN",
+     "WOMAN TO DO IT"
+    ],
+    "particles": "confetti",
+    "rays": true,
+    "text_y": 0.11,
+    "text_size": 170
+   },
+   "sounds": [
+    {
+     "type": "cheer",
+     "at": 0
+    }
+   ],
+   "narration": "No American woman had ever done that in track.",
+   "claims": [
+    {
+     "text": "first American woman to win three gold medals in track and field during a single Olympic Games",
+     "source": "s1",
+     "quote": "first American woman to win three gold medals in track and field during a single Olympic Games"
+    }
+   ],
+   "music": "full"
+  },
+  {
+   "id": "10_outro",
+   "template": "hero",
+   "beats": 5,
+   "transition": "black",
+   "params": {
+    "bg": "bg_bedroom",
+    "camera": "push",
+    "actor": {
+     "figure": "run",
+     "shirt": "#F4C02A",
+     "h": 0.42,
+     "anim": "leave",
+     "art": "rudolph_0",
+     "y": 0.75
+    },
+    "text": [
+     "GET UP",
+     "*ANYWAY"
+    ]
+   },
+   "sounds": [
+    {
+     "type": "heartbeat",
+     "at": 0
+    }
+   ],
+   "narration": "So get up. Anyway.",
+   "claims": [],
+   "music": "duck"
+  }
+ ]
+}
