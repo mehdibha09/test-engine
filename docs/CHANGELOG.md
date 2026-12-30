@@ -2,6 +2,11 @@
 
 Newest first. Derived from the Git history; commit hashes are in `git log`.
 
+## Story shots and "She Needed To Win" (branch `idea`)
+- Removed the stick-puppet modules and the "Under the Ice" Short that had been pushed to `idea` by mistake.
+- Added illustrated characters (`engine/cast.py`), parallax sets (`engine/sets.py`), a synthesized score (`engine/score.py`),
+  the `shot` template, `whip`/`zoom` transitions and seven effects. See `docs/STORY_SHOTS.md`.
+
 ## Repository cleanup (single-branch `main`)
 - Merged Stage A (`production-engine`) into `main` with a standard merge commit; no engine code changed.
 - Reduced the repository to one branch, `main`. Recovery tags: `backup-before-main-cleanup-main`, `backup-before-main-cleanup-production-engine`.

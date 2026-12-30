@@ -45,7 +45,7 @@ def timeline(board: dict, words: dict) -> dict:
                 beats += 1
         start, end = grid(beat), grid(beat + beats)
         scenes.append({"id": sc["id"], "start": round(start, 4), "end": round(end, 4), "beats": beats, "spb": round((end - start) / beats, 5),
-                       "music": sc.get("music", "full"), "sounds": sc.get("sounds", []),
+                       "music": sc.get("music", "full"), "cue": sc.get("cue", "soft"), "sounds": sc.get("sounds", []),
                        "voice": voice["file"] if voice else None,
                        "words": [{**w, "start": w["start"] + start + .12, "end": w["end"] + start + .12} for w in voice["words"]] if voice else []})
         beat += beats
@@ -103,7 +103,20 @@ class Renderer:
         c.save()
         theme = C.THEMES[sc.get("theme", self.board.get("theme", "dusk"))]
         ctx = Scene(local, info["end"] - info["start"], info.get("spb", self.tl["spb"]), theme, sc.get("params", {}), seed=i + 1)
-        TEMPLATES[sc["template"]]["draw"](c, ctx)
+        kind = sc.get("transition", "cut")
+        if kind in ("whip", "zoom") and local < .2:       # moving transitions act on the whole incoming frame
+            k = (1 - local / .2) ** 2
+            if kind == "whip":
+                c.saveLayer(None, skia.Paint(ImageFilter=skia.ImageFilters.Blur(90 * k + .1, .1, skia.TileMode.kClamp)))
+                c.translate(260 * k, 0); c.translate(g.W / 2, g.H / 2); c.scale(1 + .5 * k, 1 + .5 * k)
+            else:
+                c.saveLayer(None, skia.Paint(ImageFilter=skia.ImageFilters.Blur(14 * k + .1, 14 * k + .1, skia.TileMode.kClamp)))
+                c.translate(g.W / 2, g.H / 2); c.scale(1 + .35 * k, 1 + .35 * k)
+            c.translate(-g.W / 2, -g.H / 2)
+            TEMPLATES[sc["template"]]["draw"](c, ctx)
+            c.restore()
+        else:
+            TEMPLATES[sc["template"]]["draw"](c, ctx)
         c.restore()
         g.transition(c, sc.get("transition", "cut"), local)
         if self.chunks[i]:

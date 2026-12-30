@@ -93,16 +93,36 @@ def sfx(kind: str, length: float | None = None) -> np.ndarray:
         k = n(2.0); x = np.zeros(k)
         for i in range(0, k - 3000, int(SR * .3)):
             x[i:i + 3000] += _lp(noise(3000), 700) * _env(3000, .002, 60) * 1.6
+    elif kind == "coins":
+        k = n(.7); x = np.zeros(k)
+        for off in (0, .07, .16, .22, .33):
+            i = int(off * SR); m = k - i
+            x[i:] += np.sin(2 * np.pi * RNG.uniform(3200, 5200) * np.arange(m) / SR) * _env(m, .001, 22)
+    elif kind == "shopbell":
+        k = n(1.2); t = np.arange(k) / SR
+        x = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * d) for f, a, d in ((1568, .6, 3.5), (2093, .4, 4.5), (3136, .15, 6)))
+    elif kind == "snowstep":
+        k = n(.22); x = _bp(noise(k), 900, 5200) * _env(k, .012, 24)
+    elif kind == "step":
+        k = n(.14); x = _lp(noise(k), 1100) * _env(k, .002, 45)
+    elif kind == "thud":
+        k = n(.6); x = _sine(np.linspace(95, 40, k)) * _env(k, .002, 9) + _lp(noise(k), 900) * _env(k, .001, 18)
+    elif kind == "cloth":
+        k = n(.6); x = _bp(noise(k), 500, 2600) * np.sin(np.linspace(0, np.pi, k)) ** 2 * (.6 + .4 * np.sin(np.linspace(0, 40, k)))
+    elif kind == "breath":
+        k = n(.8); x = _bp(noise(k), 500, 2200) * np.sin(np.linspace(0, np.pi, k)) ** 3
     else:
         raise ValueError(f"unknown sound effect: {kind}")
     peak = np.max(np.abs(x)) or 1
     x = (x / peak).astype(np.float32)
     return np.stack([x, x], 1)
 
-SFX_KINDS = ["impact", "boom", "whoosh", "riser", "tick", "heartbeat", "wind", "cheer", "shatter", "bell", "footsteps"]
+SFX_KINDS = ["impact", "boom", "whoosh", "riser", "tick", "heartbeat", "wind", "cheer", "shatter", "bell", "footsteps", "coins", "shopbell",
+             "snowstep", "step", "thud", "cloth", "breath"]
 # level relative to the music bed (measured references put hits at or above the music)
 SFX_GAIN = {"impact": .8, "boom": .9, "whoosh": .45, "riser": .4, "tick": .3, "heartbeat": .9, "wind": .5,
-            "cheer": .55, "shatter": .55, "bell": .4, "footsteps": .35}
+            "cheer": .55, "shatter": .55, "bell": .4, "footsteps": .35,
+            "coins": .45, "shopbell": .4, "snowstep": .42, "step": .3, "thud": .9, "cloth": .45, "breath": .4}
 
 def add(buf, x, at, gain=1.0):
     i = int(at * SR)
@@ -144,14 +164,18 @@ def mix(timeline: dict, board: dict, project: Path) -> Path:
     out = np.zeros((int(total * SR) + 1, 2), np.float32)
     voice = np.zeros_like(out)
     music = board.get("music") or {}
-    if music.get("file") and (C.MUSIC / music["file"]).exists():
+    if music.get("score"):
+        from .score import compose
+        bed = compose(timeline)[:len(out)]
+        bed = np.pad(bed, ((0, len(out) - len(bed)), (0, 0)))
+    elif music.get("file") and (C.MUSIC / music["file"]).exists():
         track = load(C.MUSIC / music["file"])
         start = int(max(0, music.get("start", 0)) * SR)
         bed = track[start:start + len(out)]
         bed = np.pad(bed, ((0, len(out) - len(bed)), (0, 0)))
     else:
         bed = synth_beat(total, music.get("tempo", 100.0))
-    bed = bed / (np.sqrt(np.mean(bed ** 2)) + 1e-9) * 0.16
+    bed = bed / (np.sqrt(np.mean(bed ** 2)) + 1e-9) * 0.16      # a score already has its own dynamics
     env = np.ones(len(out), np.float32)
     for sc in timeline["scenes"]:
         a, b = int(sc["start"] * SR), int(sc["end"] * SR)

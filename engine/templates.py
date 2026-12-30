@@ -4,13 +4,16 @@ Every template is draw(c, s) where s is a Scene context:
   s.t seconds since the cut, s.dur, s.p progress 0..1, s.beat (beats since the cut), s.theme, s.p_ (params)
 """
 from __future__ import annotations
+import importlib.util
 import math
 from dataclasses import dataclass
+from functools import lru_cache
 
 import skia
 
 from . import gfx as g
 from . import figure as fig
+from .config import ROOT
 
 W, H = g.W, g.H
 TEMPLATES: dict[str, dict] = {}
@@ -415,3 +418,15 @@ def blackout(c, s: Scene):
         p.lineTo(x, y - 150 * math.exp(-(d / 14) ** 2) + 70 * math.exp(-((d - 30) / 14) ** 2))
     c.drawPath(p, g.paint("#FFF3DC", .85, Style=skia.Paint.kStroke_Style, StrokeWidth=5))
     sky_text(c, s)
+
+@lru_cache(maxsize=8)
+def _shot_module(path: str):
+    spec = importlib.util.spec_from_file_location("story_shots", ROOT / path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+@template("shot", ["script", "name"])
+def shot(c, s: Scene):
+    """A hand-directed shot: params.script is the Short's shots.py, params.name a function in its SHOTS table."""
+    _shot_module(s.params["script"]).SHOTS[s.params["name"]](c, s)

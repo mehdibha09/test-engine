@@ -20,7 +20,7 @@
     "music": {
       "type": "object",
       "required": ["tempo"],
-      "properties": { "file": { "type": ["string", "null"] }, "tempo": { "type": "number", "minimum": 50, "maximum": 220 }, "start": { "type": "number", "minimum": 0, "description": "seconds into the track" } }
+      "properties": { "file": { "type": ["string", "null"] }, "tempo": { "type": "number", "minimum": 50, "maximum": 220 }, "start": { "type": "number", "minimum": 0, "description": "seconds into the track" }, "score": { "type": "boolean", "description": "compose the original score in engine/score.py from each scene's cue" } }
     },
     "scenes": { "type": "array", "minItems": 3, "maxItems": 40, "items": { "$ref": "#/$defs/scene" } }
   },
@@ -32,12 +32,13 @@
       "additionalProperties": false,
       "properties": {
         "id": { "type": "string" },
-        "template": { "enum": ["painted_hook", "hero", "closeup", "word_slam", "impact", "strobe", "counter", "sign", "tape_finish", "blackout"] },
+        "template": { "enum": ["painted_hook", "hero", "closeup", "word_slam", "impact", "strobe", "counter", "sign", "tape_finish", "blackout", "shot"] },
         "beats": { "type": "integer", "minimum": 1, "maximum": 32, "description": "scene length in beats" },
-        "transition": { "enum": ["cut", "flash", "black", "iris", "blink", "stripes"] },
+        "transition": { "enum": ["cut", "flash", "black", "iris", "blink", "stripes", "whip", "zoom"] },
         "theme": { "$ref": "#/$defs/theme" },
         "params": { "type": "object", "description": "template parameters; see engine/templates.py" },
         "music": { "enum": ["full", "drop", "duck", "low", "mute"] },
+        "cue": { "enum": ["open", "soft", "lower", "hush", "cold", "build", "drop", "fall", "rise", "peak", "home"], "description": "section of the synthesized score (music.score = true)" },
         "narration": { "type": "string", "maxLength": 240 },
         "sounds": {
           "type": "array",
@@ -46,7 +47,7 @@
             "required": ["type"],
             "additionalProperties": false,
             "properties": {
-              "type": { "enum": ["impact", "boom", "whoosh", "riser", "tick", "heartbeat", "wind", "cheer", "shatter", "bell", "footsteps"] },
+              "type": { "enum": ["impact", "boom", "whoosh", "riser", "tick", "heartbeat", "wind", "cheer", "shatter", "bell", "footsteps", "coins", "shopbell", "snowstep", "step", "thud", "cloth", "breath"] },
               "at": { "type": "number", "minimum": 0, "description": "offset from scene start, in beats" },
               "gain": { "type": "number", "minimum": 0, "maximum": 3 },
               "length": { "type": "number", "minimum": 0.05, "maximum": 8 }

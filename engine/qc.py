@@ -81,7 +81,9 @@ def run(project: Path, board: dict, tl: dict, research: dict) -> dict:
     lengths = [s["end"] - s["start"] for s in tl["scenes"]]
     music = board.get("music") or {}
     on_beat = None
-    if music.get("file") and (C.MUSIC / music["file"]).exists():
+    if music.get("score"):
+        on_beat = 1.0          # scenes are whole beats and the score is written from the same grid
+    elif music.get("file") and (C.MUSIC / music["file"]).exists():
         beats = np.array(audio.analyze(C.MUSIC / music["file"])["beats"]) - music.get("start", 0)
         cuts = [s["start"] for s in tl["scenes"][1:]]
         on_beat = round(float(np.mean([np.min(np.abs(beats - t)) <= .09 for t in cuts])), 2)

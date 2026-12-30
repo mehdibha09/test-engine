@@ -32,6 +32,9 @@ Re-run one stage: `make stage S=render P=<slug>`. Existing research, script and 
 
 The full step-by-step process is in [`docs/PRODUCTION_GUIDE.md`](docs/PRODUCTION_GUIDE.md).
 
+## Story Shorts
+`projects/she-needed-to-win/video.mp4` (44 s, synthesized soundtrack) is directed shot by shot; see [`docs/STORY_SHOTS.md`](docs/STORY_SHOTS.md).
+
 ## Repository layout
 | path | purpose |
 |---|---|
