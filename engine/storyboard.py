@@ -11,6 +11,7 @@ import numpy as np
 from . import audio
 from . import config as C
 from .templates import TEMPLATES
+from . import stage  # noqa: F401  (registers the "stage" template)
 
 SCHEMA_PATH = C.ROOT / "schema" / "short.schema.json"
 

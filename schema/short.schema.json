@@ -32,12 +32,13 @@
       "additionalProperties": false,
       "properties": {
         "id": { "type": "string" },
-        "template": { "enum": ["painted_hook", "hero", "closeup", "word_slam", "impact", "strobe", "counter", "sign", "tape_finish", "blackout"] },
+        "template": { "enum": ["painted_hook", "hero", "closeup", "word_slam", "impact", "strobe", "counter", "sign", "tape_finish", "blackout", "stage"] },
         "beats": { "type": "integer", "minimum": 1, "maximum": 32, "description": "scene length in beats" },
         "transition": { "enum": ["cut", "flash", "black", "iris", "blink", "stripes"] },
         "theme": { "$ref": "#/$defs/theme" },
         "params": { "type": "object", "description": "template parameters; see engine/templates.py" },
         "music": { "enum": ["full", "drop", "duck", "low", "mute"] },
+        "muffle": { "type": "boolean", "description": "low-pass the music (under water)" },
         "narration": { "type": "string", "maxLength": 240 },
         "sounds": {
           "type": "array",
@@ -46,7 +47,7 @@
             "required": ["type"],
             "additionalProperties": false,
             "properties": {
-              "type": { "enum": ["impact", "boom", "whoosh", "riser", "tick", "heartbeat", "wind", "cheer", "shatter", "bell", "footsteps"] },
+              "type": { "enum": ["impact", "boom", "whoosh", "riser", "tick", "heartbeat", "wind", "cheer", "shatter", "bell", "footsteps", "crack", "splash", "bubbles", "punch", "gasp"] },
               "at": { "type": "number", "minimum": 0, "description": "offset from scene start, in beats" },
               "gain": { "type": "number", "minimum": 0, "maximum": 3 },
               "length": { "type": "number", "minimum": 0.05, "maximum": 8 }

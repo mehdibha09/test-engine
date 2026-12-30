@@ -1,0 +1,37 @@
+{
+ "passed": true,
+ "checks": {
+  "resolution_1080x1920": true,
+  "h264_aac": true,
+  "duration_15_to_60s": true,
+  "loudness_-14_\u00b11": true,
+  "true_peak_below_-1": true,
+  "av_length_match": true,
+  "no_blank_frames": true,
+  "no_freeze_over_1s": true,
+  "first_cut_within_5s": true,
+  "claims_supported": true,
+  "text_inside_safe_area_no_overlap": true
+ },
+ "measured": {
+  "duration": 48.83,
+  "fps": 59.999600045328194,
+  "lufs": -14.0,
+  "true_peak": -1.8,
+  "frames": 2930,
+  "longest_freeze_s": 0.0,
+  "cuts_on_beat": 1.0,
+  "scenes": 23,
+  "mean_scene_s": 2.12
+ },
+ "problems": {
+  "blank_frames_s": [],
+  "claims": [],
+  "text": []
+ },
+ "manual": [
+  "Watch once with sound.",
+  "Confirm you have the right to use the music track.",
+  "Read the script against the sources."
+ ]
+}

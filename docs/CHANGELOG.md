@@ -2,6 +2,11 @@
 
 Newest first. Derived from the Git history; commit hashes are in `git log`.
 
+## Under the Ice (branch `idea`)
+- New `stage` scene type: jointed rig with IK, faces and beat-locked cycles; ice/lake sets; accumulating damage.
+- New sounds (`crack`, `splash`, `bubbles`, `punch`, `gasp`) and per-scene underwater `muffle`.
+- Sample project `projects/under-the-ice/` with tests in `tests/test_stage.py`.
+
 ## Repository cleanup (single-branch `main`)
 - Merged Stage A (`production-engine`) into `main` with a standard merge commit; no engine code changed.
 - Reduced the repository to one branch, `main`. Recovery tags: `backup-before-main-cleanup-main`, `backup-before-main-cleanup-production-engine`.

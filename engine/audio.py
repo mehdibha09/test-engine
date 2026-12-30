@@ -93,16 +93,37 @@ def sfx(kind: str, length: float | None = None) -> np.ndarray:
         k = n(2.0); x = np.zeros(k)
         for i in range(0, k - 3000, int(SR * .3)):
             x[i:i + 3000] += _lp(noise(3000), 700) * _env(3000, .002, 60) * 1.6
+    elif kind == "crack":          # ice giving way: sharp snaps over a low groan
+        k = n(.9); x = _bp(noise(k), 90, 420) * _env(k, .02, 4) * .7
+        for _ in range(14):
+            i = int(RNG.random() ** 1.6 * k * .7); m = min(k - i, 1400)
+            x[i:i + m] += _bp(noise(m), 1500, 9000) * _env(m, .0005, 160) * RNG.uniform(.5, 1.4)
+    elif kind == "splash":
+        k = n(1.4); x = _lp(noise(k), 2600) * _env(k, .01, 3.5) + _sine(np.linspace(140, 40, k)) * _env(k, .005, 5)
+    elif kind == "bubbles":
+        k = n(1.6); x = np.zeros(k)
+        for _ in range(46):
+            i = int(RNG.random() * k * .85); m = min(k - i, int(SR * .05))
+            f0 = RNG.uniform(260, 900)
+            x[i:i + m] += _sine(np.linspace(f0, f0 * 2.1, m)) * _env(m, .004, 60) * RNG.uniform(.3, 1)
+    elif kind == "punch":          # fist on ice heard under water: dull thud plus a brittle tick
+        k = n(.45); x = _sine(np.linspace(150, 46, k)) * _env(k, .001, 11) + _lp(noise(k), 700) * _env(k, .001, 30) * 1.3
+        x[:2400] += _bp(noise(2400), 2500, 8000) * _env(2400, .0005, 110) * .5
+    elif kind == "gasp":
+        k = n(.75); e = np.minimum(1, np.arange(k) / (SR * .28)) * np.minimum(1, (k - np.arange(k)) / (SR * .18))
+        x = _bp(noise(k), 700, 2600) * e
     else:
         raise ValueError(f"unknown sound effect: {kind}")
     peak = np.max(np.abs(x)) or 1
     x = (x / peak).astype(np.float32)
     return np.stack([x, x], 1)
 
-SFX_KINDS = ["impact", "boom", "whoosh", "riser", "tick", "heartbeat", "wind", "cheer", "shatter", "bell", "footsteps"]
+SFX_KINDS = ["impact", "boom", "whoosh", "riser", "tick", "heartbeat", "wind", "cheer", "shatter", "bell", "footsteps",
+             "crack", "splash", "bubbles", "punch", "gasp"]
 # level relative to the music bed (measured references put hits at or above the music)
 SFX_GAIN = {"impact": .8, "boom": .9, "whoosh": .45, "riser": .4, "tick": .3, "heartbeat": .9, "wind": .5,
-            "cheer": .55, "shatter": .55, "bell": .4, "footsteps": .35}
+            "cheer": .55, "shatter": .55, "bell": .4, "footsteps": .35,
+            "crack": .8, "splash": .9, "bubbles": .4, "punch": 1.0, "gasp": .6}
 
 def add(buf, x, at, gain=1.0):
     i = int(at * SR)
@@ -159,6 +180,14 @@ def mix(timeline: dict, board: dict, project: Path) -> Path:
         level = {"full": 1.0, "drop": 1.15, "duck": .45, "low": .28, "mute": .03}[mode]
         env[a:b] = level
     from scipy.ndimage import uniform_filter1d
+    wet = np.zeros(len(out), np.float32)        # scenes under water hear the music through the water
+    for sc in timeline["scenes"]:
+        if sc.get("muffle"):
+            wet[int(sc["start"] * SR):int(sc["end"] * SR)] = 1.0
+    if wet.any():
+        wet = uniform_filter1d(wet, int(SR * .09))[:, None]
+        dull = np.stack([_lp(bed[:, 0], 950), _lp(bed[:, 1], 950)], 1).astype(np.float32)
+        bed = (bed * (1 - wet) + dull * 1.2 * wet).astype(np.float32)
     bed *= uniform_filter1d(env, int(SR * .04))[:, None]
     n = len(out)
     fade = int(SR * .02)
