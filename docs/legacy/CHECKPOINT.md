@@ -25,5 +25,4 @@ New channel "Not Done Yet": `docs/CHANNEL_STRATEGY.md`.
 ## Questions that would change the build (current assumption in brackets)
 1. Narration or music-only as the default? [music-only, like the references; narrated supported]
 2. Do you have rights to the Drive tracks? [unknown; samples must not be published with them]
-3. What is stickmain's analytics and language? [not found; new channel]
 4. Real athletes or fictional heroes? [real, historical, stylised]

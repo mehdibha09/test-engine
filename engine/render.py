@@ -14,7 +14,6 @@ from . import audio
 from . import config as C
 from . import gfx as g
 from .templates import TEMPLATES, Scene
-from . import stage  # noqa: F401  (registers the "stage" template)
 
 def beat_grid(music: dict, spb: float):
     """Time (from the start of the video) of beat n: the track's detected beats, or a fixed tempo without music."""
@@ -46,7 +45,7 @@ def timeline(board: dict, words: dict) -> dict:
                 beats += 1
         start, end = grid(beat), grid(beat + beats)
         scenes.append({"id": sc["id"], "start": round(start, 4), "end": round(end, 4), "beats": beats, "spb": round((end - start) / beats, 5),
-                       "music": sc.get("music", "full"), "muffle": sc.get("muffle", False), "sounds": sc.get("sounds", []),
+                       "music": sc.get("music", "full"), "sounds": sc.get("sounds", []),
                        "voice": voice["file"] if voice else None,
                        "words": [{**w, "start": w["start"] + start + .12, "end": w["end"] + start + .12} for w in voice["words"]] if voice else []})
         beat += beats

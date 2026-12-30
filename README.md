@@ -65,8 +65,6 @@ Details for every directory: [`docs/REPOSITORY_STRUCTURE.md`](docs/REPOSITORY_ST
 | [`projects/akhwari-last-place/video.mp4`](projects/akhwari-last-place/video.mp4) | music | 55 s |
 | [`projects/rudolph-leg-brace/video.mp4`](projects/rudolph-leg-brace/video.mp4) | narrated + captions | 32 s |
 | [`projects/tabei-buried-everest/video.mp4`](projects/tabei-buried-everest/video.mp4) | music | 43 s |
-| [`projects/under-the-ice/video.mp4`](projects/under-the-ice/video.mp4) | keyframed puppets ([`stage` scenes](docs/STAGE_SCENES.md)) | 49 s |
-| [`projects/under-the-ice/video-original-audio.mp4`](projects/under-the-ice/video-original-audio.mp4) | same, engine-synthesized audio only | 49 s |
 
 The music in these files is **not licence-verified** (see `LICENSES.md`). Do not publish them as they are.
 
